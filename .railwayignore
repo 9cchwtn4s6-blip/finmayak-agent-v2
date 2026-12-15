@@ -1,0 +1,10 @@
+.venv
+.tools
+__pycache__
+.git
+.env*
+logs/**
+*.jsonl
+*.zip
+demo.mp4
+mascot_3d/**

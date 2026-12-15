@@ -1,0 +1,32 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{static/**,funds.csv,agent_config.json,certs/**}",
+      "maxDuration": 60
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/monitoring/cron",
+      "schedule": "0 6 * * *"
+    }
+  ]
+}

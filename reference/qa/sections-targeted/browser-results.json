@@ -1,0 +1,76 @@
+[
+  {
+    "route": "/funds/124",
+    "widths": [
+      1280,
+      390
+    ],
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "scroll": "#growth",
+    "crop": "#growth",
+    "widths": [
+      1280,
+      390
+    ],
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "scroll": "#fees",
+    "crop": "#fees",
+    "widths": [
+      1280,
+      390
+    ],
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/124",
+    "widths": [
+      1280,
+      390
+    ],
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "scroll": "#growth",
+    "crop": "#growth",
+    "widths": [
+      1280,
+      390
+    ],
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "scroll": "#fees",
+    "crop": "#fees",
+    "widths": [
+      1280,
+      390
+    ],
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  }
+]

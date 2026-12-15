@@ -1,0 +1,1 @@
+var e=new Set([`БПИФ`,`ОПИФ`,`ЗПИФ`,`ИПИФ`]);function t(e){let t=e.match(/«([^«»]+)»/u)??e.match(/"([^"]+)"/u)??e.match(/“([^”]+)”/u);return t===null?e:t[1]}function n(t){let[n]=t.split(` `);return e.has(n)?n:null}export{t as n,n as t};

@@ -1,0 +1,5 @@
+file 'c:/Users/user/Documents/ChatGPT/агент/mascot_3d/renders/05_Model_Turntable_360.mp4'
+file 'c:/Users/user/Documents/ChatGPT/агент/mascot_3d/renders/01_Talk_Explain.mp4'
+file 'c:/Users/user/Documents/ChatGPT/агент/mascot_3d/renders/02_Talk_Excited_Story.mp4'
+file 'c:/Users/user/Documents/ChatGPT/агент/mascot_3d/renders/03_Jump_360_Spin.mp4'
+file 'c:/Users/user/Documents/ChatGPT/агент/mascot_3d/renders/04_Joy_Celebration.mp4'

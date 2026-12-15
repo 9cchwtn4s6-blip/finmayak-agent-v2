@@ -1,0 +1,296 @@
+[
+  {
+    "route": "/",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "click": "button[aria-label='Другие разделы']",
+    "wait": "[role='menu']",
+    "widths": [
+      1920,
+      1440,
+      1280
+    ],
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 99.9775,
+    "pixel_identical": false,
+    "images": "1920-75117c46f3"
+  },
+  {
+    "route": "/funds?sort=actual_ter_pct&direction=asc",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "scroll": "#growth",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 81.3337,
+    "pixel_identical": false,
+    "images": "1920-f9f22673ad"
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "scroll": "#fees",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 56.8682,
+    "pixel_identical": false,
+    "images": "1920-77f937f385"
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=315%2C207%2C53",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies/27",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "click": "button[aria-label='Другие разделы']",
+    "wait": "[role='menu']",
+    "widths": [
+      1920,
+      1440,
+      1280
+    ],
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 99.964,
+    "pixel_identical": false,
+    "images": "1440-75117c46f3"
+  },
+  {
+    "route": "/funds?sort=actual_ter_pct&direction=asc",
+    "width": 1440,
+    "height": 900,
+    "error": "Locator.wait_for: Timeout 7000ms exceeded."
+  },
+  {
+    "route": "/market?view=stories",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 53.6379,
+    "pixel_identical": false,
+    "images": "1440-020645d334"
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "scroll": "#growth",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 78.9872,
+    "pixel_identical": false,
+    "images": "1440-f9f22673ad"
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "scroll": "#fees",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=315%2C207%2C53",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies/27",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "click": "button[aria-label='Другие разделы']",
+    "wait": "[role='menu']",
+    "widths": [
+      1920,
+      1440,
+      1280
+    ],
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?sort=actual_ter_pct&direction=asc",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "scroll": "#growth",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 76.7612,
+    "pixel_identical": false,
+    "images": "1280-f9f22673ad"
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "scroll": "#fees",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=315%2C207%2C53",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies/27",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "click": "button[aria-label='Открыть меню']",
+    "wait": "[role='dialog']",
+    "widths": [
+      390
+    ],
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?sort=actual_ter_pct&direction=asc",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 60.0681,
+    "pixel_identical": false,
+    "images": "390-020645d334"
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "scroll": "#growth",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 69.1746,
+    "pixel_identical": false,
+    "images": "390-f9f22673ad"
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "scroll": "#fees",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=315%2C207%2C53",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies/27",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  }
+]

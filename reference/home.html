@@ -1,0 +1,410 @@
+<!DOCTYPE html><html lang="ru" style="color-scheme: light;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+html { background-color: rgb(237, 235, 230); }
+
+html.dark { background-color: rgb(14, 15, 19); }</style><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+[data-sonner-toaster][dir="ltr"], html[dir="ltr"] { --toast-icon-margin-start: -3px; --toast-icon-margin-end: 4px; --toast-svg-margin-start: -1px; --toast-svg-margin-end: 0px; --toast-button-margin-start: auto; --toast-button-margin-end: 0; --toast-close-button-start: 0; --toast-close-button-end: unset; --toast-close-button-transform: translate(-35%, -35%); }
+
+[data-sonner-toaster][dir="rtl"], html[dir="rtl"] { --toast-icon-margin-start: 4px; --toast-icon-margin-end: -3px; --toast-svg-margin-start: 0px; --toast-svg-margin-end: -1px; --toast-button-margin-start: 0; --toast-button-margin-end: auto; --toast-close-button-start: unset; --toast-close-button-end: 0; --toast-close-button-transform: translate(35%, -35%); }
+
+[data-sonner-toaster] { position: fixed; width: var(--width); font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; --gray1: hsl(0, 0%, 99%); --gray2: hsl(0, 0%, 97.3%); --gray3: hsl(0, 0%, 95.1%); --gray4: hsl(0, 0%, 93%); --gray5: hsl(0, 0%, 90.9%); --gray6: hsl(0, 0%, 88.7%); --gray7: hsl(0, 0%, 85.8%); --gray8: hsl(0, 0%, 78%); --gray9: hsl(0, 0%, 56.1%); --gray10: hsl(0, 0%, 52.3%); --gray11: hsl(0, 0%, 43.5%); --gray12: hsl(0, 0%, 9%); --border-radius: 8px; box-sizing: border-box; padding: 0px; margin: 0px; list-style: none; outline: 0px; z-index: 999999999; transition: transform 0.4s; }
+
+@media (hover: none) and (pointer: coarse) {
+  [data-sonner-toaster][data-lifted="true"] { transform: none; }
+}
+
+[data-sonner-toaster][data-x-position="right"] { right: var(--offset-right); }
+
+[data-sonner-toaster][data-x-position="left"] { left: var(--offset-left); }
+
+[data-sonner-toaster][data-x-position="center"] { left: 50%; transform: translateX(-50%); }
+
+[data-sonner-toaster][data-y-position="top"] { top: var(--offset-top); }
+
+[data-sonner-toaster][data-y-position="bottom"] { bottom: var(--offset-bottom); }
+
+[data-sonner-toast] { --y: translateY(100%); --lift-amount: calc(var(--lift) * var(--gap)); z-index: var(--z-index); position: absolute; opacity: 0; transform: var(--y); touch-action: none; transition: transform 0.4s, opacity 0.4s, height 0.4s, box-shadow 0.2s; box-sizing: border-box; outline: 0px; overflow-wrap: anywhere; }
+
+[data-sonner-toast][data-styled="true"] { padding: 16px; background: var(--normal-bg); border: 1px solid var(--normal-border); color: var(--normal-text); border-radius: var(--border-radius); box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px; width: var(--width); font-size: 13px; display: flex; align-items: center; gap: 6px; }
+
+[data-sonner-toast]:focus-visible { box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px, rgba(0, 0, 0, 0.2) 0px 0px 0px 2px; }
+
+[data-sonner-toast][data-y-position="top"] { top: 0px; --y: translateY(-100%); --lift: 1; --lift-amount: calc(1 * var(--gap)); }
+
+[data-sonner-toast][data-y-position="bottom"] { bottom: 0px; --y: translateY(100%); --lift: -1; --lift-amount: calc(var(--lift) * var(--gap)); }
+
+[data-sonner-toast][data-styled="true"] [data-description] { font-weight: 400; line-height: 1.4; color: rgb(63, 63, 63); }
+
+[data-rich-colors="true"][data-sonner-toast][data-styled="true"] [data-description] { color: inherit; }
+
+[data-sonner-toaster][data-sonner-theme="dark"] [data-description] { color: rgb(232, 232, 232); }
+
+[data-sonner-toast][data-styled="true"] [data-title] { font-weight: 500; line-height: 1.5; color: inherit; }
+
+[data-sonner-toast][data-styled="true"] [data-icon] { display: flex; height: 16px; width: 16px; position: relative; justify-content: flex-start; align-items: center; flex-shrink: 0; margin-left: var(--toast-icon-margin-start); margin-right: var(--toast-icon-margin-end); }
+
+[data-sonner-toast][data-promise="true"] [data-icon] > svg { opacity: 0; transform: scale(0.8); transform-origin: center center; animation: 0.3s ease 0s 1 normal forwards running sonner-fade-in; }
+
+[data-sonner-toast][data-styled="true"] [data-icon] > * { flex-shrink: 0; }
+
+[data-sonner-toast][data-styled="true"] [data-icon] svg { margin-left: var(--toast-svg-margin-start); margin-right: var(--toast-svg-margin-end); }
+
+[data-sonner-toast][data-styled="true"] [data-content] { display: flex; flex-direction: column; gap: 2px; flex: 1 1 0%; min-width: 0px; }
+
+[data-sonner-toast][data-styled="true"] [data-button] { border-radius: 4px; padding-left: 8px; padding-right: 8px; height: 24px; font-size: 12px; color: var(--normal-bg); background: var(--normal-text); margin-left: var(--toast-button-margin-start); margin-right: var(--toast-button-margin-end); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; font-weight: 500; cursor: pointer; outline: 0px; display: flex; align-items: center; flex-shrink: 0; transition: opacity 0.4s, box-shadow 0.2s; }
+
+[data-sonner-toast][data-styled="true"] [data-button]:focus-visible { box-shadow: rgba(0, 0, 0, 0.4) 0px 0px 0px 2px; }
+
+[data-sonner-toast][data-styled="true"] [data-button]:first-of-type { margin-left: var(--toast-button-margin-start); margin-right: var(--toast-button-margin-end); }
+
+[data-sonner-toast][data-styled="true"] [data-cancel] { color: var(--normal-text); background: rgba(0, 0, 0, 0.08); }
+
+[data-sonner-toaster][data-sonner-theme="dark"] [data-sonner-toast][data-styled="true"] [data-cancel] { background: rgba(255, 255, 255, 0.3); }
+
+[data-sonner-toast][data-styled="true"] [data-close-button] { position: absolute; left: var(--toast-close-button-start); right: var(--toast-close-button-end); top: 0px; height: 20px; width: 20px; display: flex; justify-content: center; align-items: center; padding: 0px; color: var(--normal-text); background: var(--normal-bg); border: 1px solid var(--normal-border); transform: var(--toast-close-button-transform); border-radius: 50%; cursor: pointer; z-index: 1; transition: opacity 0.1s, background 0.2s, border-color 0.2s; }
+
+[data-sonner-toast][data-styled="true"] [data-close-button]:focus-visible { box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px, rgba(0, 0, 0, 0.2) 0px 0px 0px 2px; }
+
+[data-sonner-toast][data-styled="true"] [data-disabled="true"] { cursor: not-allowed; }
+
+[data-sonner-toast][data-styled="true"]:hover [data-close-button]:hover { background: var(--gray2); border-color: var(--gray5); }
+
+[data-sonner-toast][data-swiping="true"]::before { content: ""; position: absolute; left: -100%; right: -100%; height: 100%; z-index: -1; }
+
+[data-sonner-toast][data-y-position="top"][data-swiping="true"]::before { bottom: 50%; transform: scaleY(3) translateY(50%); }
+
+[data-sonner-toast][data-y-position="bottom"][data-swiping="true"]::before { top: 50%; transform: scaleY(3) translateY(-50%); }
+
+[data-sonner-toast][data-swiping="false"][data-removed="true"]::before { content: ""; position: absolute; inset: 0px; transform: scaleY(2); }
+
+[data-sonner-toast][data-expanded="true"]::after { content: ""; position: absolute; left: 0px; height: calc(var(--gap) + 1px); bottom: 100%; width: 100%; }
+
+[data-sonner-toast][data-mounted="true"] { --y: translateY(0); opacity: 1; }
+
+[data-sonner-toast][data-expanded="false"][data-front="false"] { --scale: var(--toasts-before) * 0.05 + 1; --y: translateY(calc(var(--lift-amount) * var(--toasts-before))) scale(calc(-1 * var(--scale))); height: var(--front-toast-height); }
+
+[data-sonner-toast] > * { transition: opacity 0.4s; }
+
+[data-sonner-toast][data-x-position="right"] { right: 0px; }
+
+[data-sonner-toast][data-x-position="left"] { left: 0px; }
+
+[data-sonner-toast][data-expanded="false"][data-front="false"][data-styled="true"] > * { opacity: 0; }
+
+[data-sonner-toast][data-visible="false"] { opacity: 0; pointer-events: none; }
+
+[data-sonner-toast][data-mounted="true"][data-expanded="true"] { --y: translateY(calc(var(--lift) * var(--offset))); height: var(--initial-height); }
+
+[data-sonner-toast][data-removed="true"][data-front="true"][data-swipe-out="false"] { --y: translateY(calc(var(--lift) * -100%)); opacity: 0; }
+
+[data-sonner-toast][data-removed="true"][data-front="false"][data-swipe-out="false"][data-expanded="true"] { --y: translateY(calc(var(--lift) * var(--offset) + var(--lift) * -100%)); opacity: 0; }
+
+[data-sonner-toast][data-removed="true"][data-front="false"][data-swipe-out="false"][data-expanded="false"] { --y: translateY(40%); opacity: 0; transition: transform 0.5s, opacity 0.2s; }
+
+[data-sonner-toast][data-removed="true"][data-front="false"]::before { height: calc(var(--initial-height) + 20%); }
+
+[data-sonner-toast][data-swiping="true"] { transform: var(--y) translateY(var(--swipe-amount-y,0)) translateX(var(--swipe-amount-x,0)); transition: none; }
+
+[data-sonner-toast][data-swiped="true"] { user-select: none; }
+
+[data-sonner-toast][data-swipe-out="true"][data-y-position="bottom"], [data-sonner-toast][data-swipe-out="true"][data-y-position="top"] { animation-duration: 0.2s; animation-timing-function: ease-out; animation-fill-mode: forwards; }
+
+[data-sonner-toast][data-swipe-out="true"][data-swipe-direction="left"] { animation-name: swipe-out-left; }
+
+[data-sonner-toast][data-swipe-out="true"][data-swipe-direction="right"] { animation-name: swipe-out-right; }
+
+[data-sonner-toast][data-swipe-out="true"][data-swipe-direction="up"] { animation-name: swipe-out-up; }
+
+[data-sonner-toast][data-swipe-out="true"][data-swipe-direction="down"] { animation-name: swipe-out-down; }
+
+@keyframes swipe-out-left { 
+  0% { transform: var(--y) translateX(var(--swipe-amount-x)); opacity: 1; }
+  100% { transform: var(--y) translateX(calc(var(--swipe-amount-x) - 100%)); opacity: 0; }
+}
+
+@keyframes swipe-out-right { 
+  0% { transform: var(--y) translateX(var(--swipe-amount-x)); opacity: 1; }
+  100% { transform: var(--y) translateX(calc(var(--swipe-amount-x) + 100%)); opacity: 0; }
+}
+
+@keyframes swipe-out-up { 
+  0% { transform: var(--y) translateY(var(--swipe-amount-y)); opacity: 1; }
+  100% { transform: var(--y) translateY(calc(var(--swipe-amount-y) - 100%)); opacity: 0; }
+}
+
+@keyframes swipe-out-down { 
+  0% { transform: var(--y) translateY(var(--swipe-amount-y)); opacity: 1; }
+  100% { transform: var(--y) translateY(calc(var(--swipe-amount-y) + 100%)); opacity: 0; }
+}
+
+@media (max-width: 600px) {
+  [data-sonner-toaster] { position: fixed; right: var(--mobile-offset-right); left: var(--mobile-offset-left); width: 100%; }
+  [data-sonner-toaster][dir="rtl"] { left: calc(var(--mobile-offset-left) * -1); }
+  [data-sonner-toaster] [data-sonner-toast] { left: 0px; right: 0px; width: calc(100% - var(--mobile-offset-left) * 2); }
+  [data-sonner-toaster][data-x-position="left"] { left: var(--mobile-offset-left); }
+  [data-sonner-toaster][data-y-position="bottom"] { bottom: var(--mobile-offset-bottom); }
+  [data-sonner-toaster][data-y-position="top"] { top: var(--mobile-offset-top); }
+  [data-sonner-toaster][data-x-position="center"] { left: var(--mobile-offset-left); right: var(--mobile-offset-right); transform: none; }
+}
+
+[data-sonner-toaster][data-sonner-theme="light"] { --normal-bg: #fff; --normal-border: var(--gray4); --normal-text: var(--gray12); --success-bg: hsl(143, 85%, 96%); --success-border: hsl(145, 92%, 87%); --success-text: hsl(140, 100%, 27%); --info-bg: hsl(208, 100%, 97%); --info-border: hsl(221, 91%, 93%); --info-text: hsl(210, 92%, 45%); --warning-bg: hsl(49, 100%, 97%); --warning-border: hsl(49, 91%, 84%); --warning-text: hsl(31, 92%, 45%); --error-bg: hsl(359, 100%, 97%); --error-border: hsl(359, 100%, 94%); --error-text: hsl(360, 100%, 45%); }
+
+[data-sonner-toaster][data-sonner-theme="light"] [data-sonner-toast][data-invert="true"] { --normal-bg: #000; --normal-border: hsl(0, 0%, 20%); --normal-text: var(--gray1); }
+
+[data-sonner-toaster][data-sonner-theme="dark"] [data-sonner-toast][data-invert="true"] { --normal-bg: #fff; --normal-border: var(--gray3); --normal-text: var(--gray12); }
+
+[data-sonner-toaster][data-sonner-theme="dark"] { --normal-bg: #000; --normal-bg-hover: hsl(0, 0%, 12%); --normal-border: hsl(0, 0%, 20%); --normal-border-hover: hsl(0, 0%, 25%); --normal-text: var(--gray1); --success-bg: hsl(150, 100%, 6%); --success-border: hsl(147, 100%, 12%); --success-text: hsl(150, 86%, 65%); --info-bg: hsl(215, 100%, 6%); --info-border: hsl(223, 43%, 17%); --info-text: hsl(216, 87%, 65%); --warning-bg: hsl(64, 100%, 6%); --warning-border: hsl(60, 100%, 9%); --warning-text: hsl(46, 87%, 65%); --error-bg: hsl(358, 76%, 10%); --error-border: hsl(357, 89%, 16%); --error-text: hsl(358, 100%, 81%); }
+
+[data-sonner-toaster][data-sonner-theme="dark"] [data-sonner-toast] [data-close-button] { background: var(--normal-bg); border-color: var(--normal-border); color: var(--normal-text); }
+
+[data-sonner-toaster][data-sonner-theme="dark"] [data-sonner-toast] [data-close-button]:hover { background: var(--normal-bg-hover); border-color: var(--normal-border-hover); }
+
+[data-rich-colors="true"][data-sonner-toast][data-type="success"] { background: var(--success-bg); border-color: var(--success-border); color: var(--success-text); }
+
+[data-rich-colors="true"][data-sonner-toast][data-type="success"] [data-close-button] { background: var(--success-bg); border-color: var(--success-border); color: var(--success-text); }
+
+[data-rich-colors="true"][data-sonner-toast][data-type="info"] { background: var(--info-bg); border-color: var(--info-border); color: var(--info-text); }
+
+[data-rich-colors="true"][data-sonner-toast][data-type="info"] [data-close-button] { background: var(--info-bg); border-color: var(--info-border); color: var(--info-text); }
+
+[data-rich-colors="true"][data-sonner-toast][data-type="warning"] { background: var(--warning-bg); border-color: var(--warning-border); color: var(--warning-text); }
+
+[data-rich-colors="true"][data-sonner-toast][data-type="warning"] [data-close-button] { background: var(--warning-bg); border-color: var(--warning-border); color: var(--warning-text); }
+
+[data-rich-colors="true"][data-sonner-toast][data-type="error"] { background: var(--error-bg); border-color: var(--error-border); color: var(--error-text); }
+
+[data-rich-colors="true"][data-sonner-toast][data-type="error"] [data-close-button] { background: var(--error-bg); border-color: var(--error-border); color: var(--error-text); }
+
+.sonner-loading-wrapper { --size: 16px; height: var(--size); width: var(--size); position: absolute; inset: 0px; z-index: 10; }
+
+.sonner-loading-wrapper[data-visible="false"] { transform-origin: center center; animation: 0.2s ease 0s 1 normal forwards running sonner-fade-out; }
+
+.sonner-spinner { position: relative; top: 50%; left: 50%; height: var(--size); width: var(--size); }
+
+.sonner-loading-bar { animation: 1.2s linear 0s infinite normal none running sonner-spin; background: var(--gray11); border-radius: 6px; height: 8%; left: -10%; position: absolute; top: -3.9%; width: 24%; }
+
+.sonner-loading-bar:first-child { animation-delay: -1.2s; transform: rotate(0.0001deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(2) { animation-delay: -1.1s; transform: rotate(30deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(3) { animation-delay: -1s; transform: rotate(60deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(4) { animation-delay: -0.9s; transform: rotate(90deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(5) { animation-delay: -0.8s; transform: rotate(120deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(6) { animation-delay: -0.7s; transform: rotate(150deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(7) { animation-delay: -0.6s; transform: rotate(180deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(8) { animation-delay: -0.5s; transform: rotate(210deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(9) { animation-delay: -0.4s; transform: rotate(240deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(10) { animation-delay: -0.3s; transform: rotate(270deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(11) { animation-delay: -0.2s; transform: rotate(300deg) translate(146%); }
+
+.sonner-loading-bar:nth-child(12) { animation-delay: -0.1s; transform: rotate(330deg) translate(146%); }
+
+@keyframes sonner-fade-in { 
+  0% { opacity: 0; transform: scale(0.8); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes sonner-fade-out { 
+  0% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+
+@keyframes sonner-spin { 
+  0% { opacity: 1; }
+  100% { opacity: 0.15; }
+}
+
+@media (prefers-reduced-motion) {
+  .sonner-loading-bar, [data-sonner-toast], [data-sonner-toast] > * { transition: none !important; animation: auto ease 0s 1 normal none running none !important; }
+}
+
+.sonner-loader { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); transform-origin: center center; transition: opacity 0.2s, transform 0.2s; }
+
+.sonner-loader[data-visible="false"] { opacity: 0; transform: scale(0.8) translate(-50%, -50%); }</style><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+#nprogress { pointer-events: none; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin: 0px; padding: 0px; overflow: visible; right: unset; bottom: unset; width: 100%; height: 0px; position: fixed; top: 0px; left: 0px; }
+
+#nprogress::backdrop { display: none; }
+
+#nprogress .bar { background: rgb(75, 85, 99); position: fixed; z-index: 1031; top: 0px; left: 0px; width: 100%; height: 2px; }
+
+#nprogress .peg { display: block; position: absolute; right: 0px; width: 100px; height: 100%; box-shadow: rgb(75, 85, 99) 0px 0px 10px, rgb(75, 85, 99) 0px 0px 5px; opacity: 1; transform: rotate(3deg) translate(0px, -4px); }
+
+#nprogress .spinner { display: block; position: fixed; z-index: 1031; top: 15px; right: 15px; }
+
+#nprogress .spinner-icon { width: 18px; height: 18px; box-sizing: border-box; border-width: 2px; border-style: solid; border-color: rgb(75, 85, 99) transparent transparent rgb(75, 85, 99); border-image: none; border-radius: 50%; animation: 400ms linear 0s infinite normal none running nprogress-spinner; }
+
+.nprogress-custom-parent { overflow: hidden; position: relative; }
+
+.nprogress-custom-parent #nprogress .spinner, .nprogress-custom-parent #nprogress .bar { position: absolute; }
+
+@keyframes nprogress-spinner { 
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}</style>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+      <meta name="ytm-v2" id="analytics-ytm-meta">      <script type="text/javascript" async="" src="https://mc.yandex.ru/metrika/tag.js?id=114163427"></script><script id="finmayak-session" nonce="">
+        window.finmayakMetrikaId = 114163427;
+        
+    (function(w) {
+  /*! @script-version 1.0.0 */
+  /*! js-cookie v3.0.5 | MIT */
+  !function(e,t){"object"==typeof exports&&"undefined"!=typeof module?module.exports=t():"function"==typeof define&&define.amd?define(t):(e="undefined"!=typeof globalThis?globalThis:e||self,function(){var n=e.Cookies,o=e.Cookies=t();o.noConflict=function(){return e.Cookies=n,o}}())}(this,(function(){"use strict";function e(e){for(var t=1;t<arguments.length;t++){var n=arguments[t];for(var o in n)e[o]=n[o]}return e}var t=function t(n,o){function r(t,r,i){if("undefined"!=typeof document){"number"==typeof(i=e({},o,i)).expires&&(i.expires=new Date(Date.now()+864e5*i.expires)),i.expires&&(i.expires=i.expires.toUTCString()),t=encodeURIComponent(t).replace(/%(2[346B]|5E|60|7C)/g,decodeURIComponent).replace(/[()]/g,escape);var c="";for(var u in i)i[u]&&(c+="; "+u,!0!==i[u]&&(c+="="+i[u].split(";")[0]));return document.cookie=t+"="+n.write(r,t)+c}}return Object.create({set:r,get:function(e){if("undefined"!=typeof document&&(!arguments.length||e)){for(var t=document.cookie?document.cookie.split("; "):[],o={},r=0;r<t.length;r++){var i=t[r].split("="),c=i.slice(1).join("=");try{var u=decodeURIComponent(i[0]);if(o[u]=n.read(c,u),e===u)break}catch(e){}}return e?o[e]:o}},remove:function(t,n){r(t,"",e({},n,{expires:-1}))},withAttributes:function(n){return t(this.converter,e({},this.attributes,n))},withConverter:function(n){return t(e({},this.converter,n),this.attributes)}},{attributes:{value:Object.freeze(o)},converter:{value:Object.freeze(n)}})}({read:function(e){return'"'===e[0]&&(e=e.slice(1,-1)),e.replace(/(%[\dA-F]{2})+/gi,decodeURIComponent)},write:function(e){return encodeURIComponent(e).replace(/%(2[346BF]|3[AC-F]|40|5[BDE]|60|7[BCD])/g,decodeURIComponent)}},{path:"/"});return t}));
+  function uuidv4(){return ([1e7]+-1e3+-4e3+-8e3+-1e11).replace(/[018]/g,function(a){return (a^Math.random()*16>>a/4).toString(16)})}
+  function normalizeDomain(domain) {return '.'+domain.replace(/^http(s)?:\/\//gi, '').replace(/\/$/, '').split('.').slice(-2).join('.')}
+  var uuidv4re=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+  var browserId=Cookies.get('browserId')||w.browserId||(function(){
+    try{return w.localStorage.getItem('browserId');}catch(e){return null;}
+  })()||uuidv4();
+  var sessionId=Cookies.get('browserSessionId')||w.browserSessionId||(function(){
+    try{return w.sessionStorage.getItem('browserSessionId')||w.sessionStorage.getItem('browserId');}catch(e){return null;}
+  })()||uuidv4();
+  if(!browserId.match(uuidv4re)){browserId=uuidv4();}
+  if(!sessionId.match(uuidv4re)){sessionId=uuidv4();}
+  w.browserId=browserId;
+  w.browserSessionId=sessionId;
+  try{
+    w.localStorage.setItem('browserId', browserId);
+    w.sessionStorage.setItem('browserId', sessionId);
+    w.sessionStorage.setItem('browserSessionId', sessionId);
+  }catch(e){}
+  var domain=normalizeDomain(w.location.hostname);
+  var cookieOptions={path:'/',secure:true,domain:domain,sameSite:w.location.protocol==='https:'?'None':'Lax'};
+  Cookies.set('browserId',browserId,Object.assign({},cookieOptions,{expires: 365}));
+  Cookies.set('browserSessionId',sessionId,cookieOptions);
+  w.dataLayer=w.dataLayer||[];w._mtm=w._mtm||[];
+  w.dataLayer.push({event:'set-vars-event',browser_id:browserId,session_id:sessionId});
+  w._mtm.push({event:'setBrowserSession',browser_id:browserId,session_id:sessionId});
+})(window);
+  
+      </script>
+      <script id="finmayak-yandex" nonce="">
+        
+    (function(document) {
+      
+    (function(w,l,d, isolated){
+    w._ytm_initialized=false;
+      w[l]=w[l]||function(){(w[l].a=w[l].a||[]).push(arguments)};
+      w[l].l=1*new Date();
+      w._init_ytm=function(){
+        if(w._ytm_initialized)return;
+        var j;
+        for(j=0;j<d.scripts.length;j++){
+          if(d.scripts[j].src==='https://mc.yandex.ru/metrika/tag.js?id=114163427'){
+            return;
+          }
+        }
+        var g=d.createElement('script'),s=d.getElementsByTagName('script')[0];
+        g.type='text/javascript';
+        g.async=true;
+        g.src='https://mc.yandex.ru/metrika/tag.js?id=114163427';
+        s.parentNode.insertBefore(g,s);
+        g.onload = function () {
+        w._ytm_initialized=true;
+        if(isolated)return;
+          w.ym('114163427', 'init', {
+            ssr: true,
+            webvisor: true,
+            clickmap: true,
+            ecommerce: 'dataLayer',
+            referrer: d.referrer,
+            url: d.location.href,
+            accurateTrackBounce: true,
+            trackLinks: true,
+          });
+        };
+      }
+    })(window,'ym',document, false);
+  
+    })({
+      scripts: document.scripts,
+      createElement: document.createElement.bind(document),
+      getElementsByTagName: document.getElementsByTagName.bind(document),
+      referrer: document.referrer,
+      location: { href: document.location.href }
+    });
+  
+      </script>
+      <script id="finmayak-analytics-init" nonce="">
+        
+    (function(w,m,y){
+      if(typeof w[m]==='function')w[m]();
+      if(typeof w[y]==='function')w[y]();
+    })(window,'_init_mtm','_init_ytm');
+  
+      </script>
+
+    <script nonce="">
+      ;(() => {
+        const match = document.cookie.match(/(?:^|; )appearance=([^;]*)/)
+        const appearance = match ? decodeURIComponent(match[1]) : 'system'
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+
+        if (appearance === 'dark' || (appearance === 'system' && prefersDark)) {
+          document.documentElement.classList.add('dark')
+        }
+      })()
+    </script>
+
+    
+
+    <link rel="icon" href="https://finmayak.com/favicon.ico?v=2026-11c" sizes="any">
+    <link rel="icon" href="https://finmayak.com/favicon.svg?v=2026-11c" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="https://finmayak.com/apple-touch-icon.png?v=2026-11c">
+    <title data-inertia="">Рейтинг ПИФ на проверяемых данных - ФинМаяк</title>
+    <meta name="description" content="Сравните паевые фонды по доходности, риску и комиссиям. Изучайте состав, выплаты и условия фондов на ФинМаяке.">
+    <link rel="canonical" href="https://finmayak.com/" data-inertia="canonical">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ФинМаяк">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Рейтинг ПИФ на проверяемых данных">
+    <meta property="og:description" content="Сравните паевые фонды по доходности, риску и комиссиям. Изучайте состав, выплаты и условия фондов на ФинМаяке.">
+    <meta property="og:url" content="https://finmayak.com/">
+    <meta property="og:image" content="https://finmayak.com/og/default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Рейтинг ПИФ на проверяемых данных">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ФинМаяк","url":"https://finmayak.com/","logo":"https://finmayak.com/apple-touch-icon.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ФинМаяк","url":"https://finmayak.com/","inLanguage":"ru-RU"}</script>
+
+<link rel="preload" as="style" href="https://finmayak.com/assets/app-CAlbM3gI.css">
+<link rel="modulepreload" href="https://finmayak.com/assets/app-CMWKbt_1.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/jsx-runtime-CH7W3zsc.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/react-dom-D2gGEAxx.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/dist-0Ze7g2ku.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/dist-CjIaTrsH.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/clsx-C9INuLrw.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/createLucideIcon-DtCHBBUJ.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/main-BvuQlotJ.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/arrow-right-Cv5E23Ob.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/sliders-horizontal-ctRlgLbs.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/format-CjvVE1Cj.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/rating-group-BoAtiALo.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/segment-glyph-BM5XWp7L.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/hint-B4EyCACH.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/fund-display-hfAkZUon.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/rating-stars-Sb4Z2TvV.js">
+<link rel="modulepreload" href="https://finmayak.com/assets/onboarding-IDGqFN_D.js">
+<script type="module" defer="" nonce="" src="https://finmayak.com/assets/app-CMWKbt_1.js"></script>
+<link rel="stylesheet" href="https://finmayak.com/assets/app-CAlbM3gI.css">
+<script type="module" defer="" nonce="" src="https://finmayak.com/assets/main-BvuQlotJ.js"></script>
+<link rel="stylesheet" nonce="" href="https://finmayak.com/assets/app-CAlbM3gI.css">
+    
+  </head>
+
+  <body class="font-sans antialiased">
+      <noscript><div><img src="https://mc.yandex.ru/watch/114163427" style="position:absolute; left:-9999px;" alt="" /></div></noscript><script data-page="app" type="application/json">{"component":"main","url":"\/","version":"20896374aed7e7a24fddaddbc2c639ad","props":{"name":"FinMayak","sidebarOpen":true,"ratingBatchNotice":null,"demo":false,"canonicalUrl":"https:\/\/finmayak.com\/","ratingAsOf":"2026-11-30","ratedTotal":184,"ratedGroupTotal":13,"returnsAsOf":"2026-12-09","registryTotal":376,"topFunds":[{"id":102,"full_name":"ОПИФ рыночных финансовых инструментов «Атон – Дивидендные акции: Рантье»","rating_group":"Фонд акций Large-Blend\/Growth","stars_overall":5,"return_1y":-0.02864454,"return_as_of":"2026-12-08"},{"id":191,"full_name":"БПИФ рыночных финансовых инструментов «Ингосстрах Инфляционный»","rating_group":"Фонд облигаций Гособлигации","stars_overall":5,"return_1y":0.20270909,"return_as_of":"2026-12-09"},{"id":21,"full_name":"ОПИФ рыночных финансовых инструментов «ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода»","rating_group":"Смешанные фонды — консервативные","stars_overall":5,"return_1y":0.04845704,"return_as_of":"2026-12-08"},{"id":24,"full_name":"ОПИФ рыночных финансовых инструментов «Апрель Капитал – Акции»","rating_group":"Фонд акций Large-Value","stars_overall":5,"return_1y":-0.13889768,"return_as_of":"2026-12-08"},{"id":96,"full_name":"ОПИФ рыночных финансовых инструментов «Оборонный»","rating_group":"Фонд облигаций Смешанные: гос + корп","stars_overall":5,"return_1y":0.13455828,"return_as_of":"2026-12-08"}],"groupCounts":[{"id":"eq","label":"Акции","count":109},{"id":"bd","label":"Облигации","count":143},{"id":"mm","label":"Денежный рынок","count":32},{"id":"mx","label":"Смешанные","count":72},{"id":"cm","label":"Драгметаллы","count":20}],"errors":{},"auth":{"user":null,"is_author":false,"posts_public":false}},"deferredProps":{},"mergeProps":[],"deepMergeProps":[],"prependProps":[],"matchPropsOn":[],"onceProps":{},"scrollProps":{},"rescuedProps":[],"sharedProps":["errors","name","auth","sidebarOpen","ratingBatchNotice","demo","canonicalUrl"],"flash":{}}</script><div data-server-rendered="true" id="app"><div class="flex min-h-screen w-full flex-col"><div class="border-b border-sidebar-border/80"><div class="mx-auto flex h-16 items-center px-4 md:max-w-7xl"><div class="shrink-0 xl:hidden"><button data-slot="sheet-trigger" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-[color,box-shadow] disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-accent hover:text-accent-foreground size-9 mr-2 h-11 w-11" aria-label="Открыть меню" type="button" aria-haspopup="dialog" aria-expanded="false" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-5 w-5" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div><a class="flex shrink-0 items-center space-x-2" href="https://finmayak.com/"><svg viewBox="0 0 186 214" class="w-auto shrink-0 h-14" role="img" aria-label="ФинМаяк"><g transform="translate(18 0)" fill="#e3352b"><path d="M0 162V118H54V88H106V56H148V162Z"></path><path d="M127 0L150 23L127 46L104 23Z"></path></g><path transform="translate(0 188)" class="fill-foreground" d="M11.05 26V22.21Q9.05 22.55 7.25 22.05Q5.45 21.56 4.06 20.29Q2.67 19.01 1.88 17Q1.08 14.99 1.08 12.28Q1.08 9.57 1.88 7.53Q2.67 5.49 4.06 4.18Q5.45 2.87 7.25 2.35Q9.05 1.82 11.05 2.17V0H15.92V2.17Q17.93 1.82 19.73 2.35Q21.54 2.87 22.93 4.18Q24.32 5.49 25.12 7.53Q25.93 9.57 25.93 12.28Q25.93 14.99 25.12 17Q24.32 19.01 22.93 20.29Q21.54 21.56 19.73 22.05Q17.93 22.55 15.92 22.21V26ZM11.05 17.73V6.57Q9.52 6.32 8.53 6.77Q7.55 7.22 7.01 8.1Q6.48 8.97 6.27 10.08Q6.07 11.19 6.07 12.28Q6.07 13.36 6.27 14.43Q6.48 15.49 7.01 16.33Q7.55 17.17 8.53 17.57Q9.52 17.97 11.05 17.73ZM15.92 17.73Q17.46 17.97 18.43 17.56Q19.41 17.15 19.96 16.33Q20.51 15.51 20.73 14.47Q20.94 13.43 20.94 12.42Q20.94 11.41 20.73 10.29Q20.51 9.17 19.96 8.24Q19.41 7.31 18.43 6.82Q17.46 6.32 15.92 6.57ZM51.18 26H46.2V8.67L34.89 26H29.91V0H34.89V17.33L46.2 0H51.18ZM56.61 26V0H61.52V10.69H73.15V0H78.06V26H73.15V15.28H61.52V26ZM83.48 26V0H87.89L96.48 17.26L105.08 0H109.48V26H104.9V10.47L97.35 26H95.62L88.07 10.47V26ZM113.11 26 121.05 0H128.38L136.33 26H131.27L129.59 20.58H119.81L118.16 26ZM128.18 16 124.66 4.6 121.2 16ZM159.09 26H154.18V17.19H148.7L144.43 26H138.86L143.56 16.38Q141.86 15.62 140.85 14.17Q139.23 11.86 139.23 8.59Q139.23 6.41 139.94 4.63Q140.65 2.85 142.13 1.68Q143.61 0.51 145.94 0.14Q146.47 0.05 147.1 0.03Q147.73 0 148.11 0H159.09ZM154.18 12.6V4.59H148.33Q147.95 4.59 147.49 4.62Q147.04 4.66 146.66 4.77Q145.67 5.04 145.13 5.68Q144.59 6.32 144.38 7.1Q144.17 7.89 144.17 8.59Q144.17 9.3 144.38 10.08Q144.59 10.87 145.13 11.51Q145.67 12.15 146.66 12.42Q147.04 12.53 147.49 12.57Q147.95 12.6 148.33 12.6ZM164.51 26V0H169.43V11.99L179.32 0H185.31L174.44 12.82L186 26H179.79L169.43 14.16V26Z"></path></svg></a><div class="ml-6 hidden min-w-0 h-full items-center xl:flex"><nav aria-label="Основная навигация" data-orientation="horizontal" dir="ltr" data-slot="navigation-menu" data-viewport="true" class="group/navigation-menu relative max-w-max flex-1 justify-center flex h-full items-stretch"><div style="position: relative;"><ul data-orientation="horizontal" data-slot="navigation-menu-list" class="group flex-1 list-none justify-center gap-1 flex h-full items-stretch space-x-2" dir="ltr"><li data-slot="navigation-menu-item" class="relative flex h-full items-center"><a class="group inline-flex w-max items-center justify-center rounded-md bg-background py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground disabled:pointer-events-none disabled:opacity-50 data-[active=true]:bg-accent/50 data-[state=open]:bg-accent/50 data-[active=true]:text-accent-foreground ring-ring/10 dark:ring-ring/20 dark:outline-ring/40 outline-ring/50 transition-[color,box-shadow] focus-visible:ring-4 focus-visible:outline-1 h-9 cursor-pointer px-3" href="https://finmayak.com/funds"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star mr-2 h-4 w-4" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>Рейтинг фондов</a></li><li data-slot="navigation-menu-item" class="relative flex h-full items-center"><a class="group inline-flex w-max items-center justify-center rounded-md bg-background py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground disabled:pointer-events-none disabled:opacity-50 data-[active=true]:bg-accent/50 data-[state=open]:bg-accent/50 data-[active=true]:text-accent-foreground ring-ring/10 dark:ring-ring/20 dark:outline-ring/40 outline-ring/50 transition-[color,box-shadow] focus-visible:ring-4 focus-visible:outline-1 h-9 cursor-pointer px-3" href="https://finmayak.com/groups"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers mr-2 h-4 w-4" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg>Группы фондов</a></li><li data-slot="navigation-menu-item" class="relative flex h-full items-center"><a class="group inline-flex w-max items-center justify-center rounded-md bg-background py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground disabled:pointer-events-none disabled:opacity-50 data-[active=true]:bg-accent/50 data-[state=open]:bg-accent/50 data-[active=true]:text-accent-foreground ring-ring/10 dark:ring-ring/20 dark:outline-ring/40 outline-ring/50 transition-[color,box-shadow] focus-visible:ring-4 focus-visible:outline-1 h-9 cursor-pointer px-3" href="https://finmayak.com/leaders"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy mr-2 h-4 w-4" aria-hidden="true"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"></path><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"></path><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"></path><path d="M4 22h16"></path><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"></path></svg>Лидеры</a></li><li data-slot="navigation-menu-item" class="relative flex h-full items-center"><a class="group inline-flex w-max items-center justify-center rounded-md bg-background py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground disabled:pointer-events-none disabled:opacity-50 data-[active=true]:bg-accent/50 data-[state=open]:bg-accent/50 data-[active=true]:text-accent-foreground ring-ring/10 dark:ring-ring/20 dark:outline-ring/40 outline-ring/50 transition-[color,box-shadow] focus-visible:ring-4 focus-visible:outline-1 h-9 cursor-pointer px-3" href="https://finmayak.com/market"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe mr-2 h-4 w-4" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>Рынок</a></li><li data-slot="navigation-menu-item" class="relative flex h-full items-center"><a class="group inline-flex w-max items-center justify-center rounded-md bg-background py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground disabled:pointer-events-none disabled:opacity-50 data-[active=true]:bg-accent/50 data-[state=open]:bg-accent/50 data-[active=true]:text-accent-foreground ring-ring/10 dark:ring-ring/20 dark:outline-ring/40 outline-ring/50 transition-[color,box-shadow] focus-visible:ring-4 focus-visible:outline-1 h-9 cursor-pointer px-3" href="https://finmayak.com/learn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mr-2 h-4 w-4" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"></path></svg>База знаний</a></li><li data-slot="navigation-menu-item" class="relative flex h-full items-center"><a class="group inline-flex w-max items-center justify-center rounded-md bg-background py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground disabled:pointer-events-none disabled:opacity-50 data-[active=true]:bg-accent/50 data-[state=open]:bg-accent/50 data-[active=true]:text-accent-foreground ring-ring/10 dark:ring-ring/20 dark:outline-ring/40 outline-ring/50 transition-[color,box-shadow] focus-visible:ring-4 focus-visible:outline-1 h-9 cursor-pointer px-3" href="https://finmayak.com/methodology"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open mr-2 h-4 w-4" aria-hidden="true"><path d="M12 5v16"></path><path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"></path></svg>Методология</a></li><li data-slot="navigation-menu-item" class="relative flex h-full items-center"><button data-slot="dropdown-menu-trigger" class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-[color,box-shadow] disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive hover:bg-accent hover:text-accent-foreground py-2 has-[>svg]:px-3 h-9 gap-1 px-3" aria-label="Другие разделы" type="button" id="radix-_r_b_" aria-haspopup="menu" aria-expanded="false" data-state="closed">Ещё<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></li></ul></div><div class="absolute top-full left-0 isolate z-50 flex justify-center"></div></nav></div><div class="ml-auto flex shrink-0 items-center space-x-2 pl-2"></div></div></div><main class="mx-auto flex h-full w-full max-w-7xl flex-1 flex-col gap-4 rounded-xl"><div class="px-4 py-10 sm:px-6 lg:px-8 lg:py-8"><section class="grid grid-cols-1 items-start gap-12 lg:grid-cols-[minmax(0,1fr)_auto]"><div class="max-w-2xl lg:pt-6"><div class="mb-6 flex flex-wrap items-center gap-2"><div class="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check size-3.5 text-foreground" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></svg>Данные Московской биржи и Банка России</div></div><h1 class="text-4xl leading-tight font-semibold tracking-tight text-balance sm:text-5xl">Найдите свой фонд среди <span class="font-mono tabular-nums">376</span> вариантов</h1><p class="mt-6 max-w-xl text-lg leading-relaxed text-foreground">Независимый рейтинг ОПИФов и БПИФов. Сравниваем доходность с учётом риска внутри каждой категории</p><div class="mt-9 flex flex-wrap items-center gap-4"><a class="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90" href="https://finmayak.com/funds">Все фонды<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a class="text-sm font-semibold text-foreground underline underline-offset-4 hover:no-underline" href="https://finmayak.com/onboarding/story">Как устроены группы фондов</a></div><div class="mt-8 max-w-xl"><p class="text-sm font-semibold text-foreground">По типу активов</p><div class="mt-2 flex flex-wrap gap-1.5"><a class="inline-flex items-center gap-1 rounded-md border border-input bg-card px-2 py-1 text-xs font-semibold text-foreground transition-colors hover:bg-accent" href="https://finmayak.com/funds?group=eq&amp;scope=main,young,unrated">Акции <span class="font-mono text-[11px] font-normal text-muted-foreground tabular-nums">109</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-3 text-muted-foreground" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a><a class="inline-flex items-center gap-1 rounded-md border border-input bg-card px-2 py-1 text-xs font-semibold text-foreground transition-colors hover:bg-accent" href="https://finmayak.com/funds?group=bd&amp;scope=main,young,unrated">Облигации <span class="font-mono text-[11px] font-normal text-muted-foreground tabular-nums">143</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-3 text-muted-foreground" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a><a class="inline-flex items-center gap-1 rounded-md border border-input bg-card px-2 py-1 text-xs font-semibold text-foreground transition-colors hover:bg-accent" href="https://finmayak.com/funds?group=mm&amp;scope=main,young,unrated">Денежный рынок <span class="font-mono text-[11px] font-normal text-muted-foreground tabular-nums">32</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-3 text-muted-foreground" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a><a class="inline-flex items-center gap-1 rounded-md border border-input bg-card px-2 py-1 text-xs font-semibold text-foreground transition-colors hover:bg-accent" href="https://finmayak.com/funds?group=mx&amp;scope=main,young,unrated">Смешанные <span class="font-mono text-[11px] font-normal text-muted-foreground tabular-nums">72</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-3 text-muted-foreground" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a><a class="inline-flex items-center gap-1 rounded-md border border-input bg-card px-2 py-1 text-xs font-semibold text-foreground transition-colors hover:bg-accent" href="https://finmayak.com/funds?group=cm&amp;scope=main,young,unrated">Драгметаллы <span class="font-mono text-[11px] font-normal text-muted-foreground tabular-nums">20</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-3 text-muted-foreground" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a></div></div></div><div class="flex justify-center lg:justify-end"><section aria-labelledby="category-leaders-title" class="w-full max-w-[500px] rounded-2xl border border-border bg-card"><div class="border-b border-border px-5 py-4"><h2 id="category-leaders-title" class="text-[17px] leading-snug font-bold tracking-[-0.01em] text-balance text-foreground">Лидеры рейтинга <span class="inline-flex align-middle"><span tabindex="0" role="note" aria-label="В каждой категории может быть несколько фондов с оценкой 5 звёзд. Оценка учитывает прошлую доходность и уровень риска. Доходность за год показываем для справки." class="-m-3 inline-flex cursor-help items-center justify-center rounded-full p-3 text-muted-foreground/60 hover:text-muted-foreground" data-state="closed"><span aria-hidden="true" class="flex size-4 items-center justify-center text-[11px]">ⓘ</span></span></span></h2><p class="mt-1.5 text-xs leading-relaxed text-muted-foreground">Фонды с максимальной оценкой в своих категориях</p></div><ul class="list-none divide-y divide-border/60 px-5"><li><a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3" href="https://finmayak.com/funds/102"><div class="min-w-0"><div class="mb-1.5 flex min-w-0"><span class="inline-flex max-w-full items-start gap-1.5 rounded-md px-2 py-1 text-[12px] leading-4 font-semibold bg-asset-eq/10 text-asset-eq"><span aria-hidden="true" class="flex shrink-0 items-center"><svg viewBox="0 0 28 28" width="16" height="16" role="img" aria-label="Крупные компании: рост и смешанный стиль"><title>Крупные компании: рост и смешанный стиль</title><defs><clipPath id="sg-_r_e_"><rect x="1" y="1" width="26" height="26" rx="6"></rect></clipPath></defs><g clip-path="url(#sg-_r_e_)"><rect x="1" y="1" width="26" height="26" rx="6" class="fill-asset-eq/6 dark:fill-asset-eq/15"></rect><rect x="14" y="2" width="12" height="12" class="fill-asset-eq/25 dark:fill-asset-eq/45"></rect></g><g class="stroke-asset-eq/55 dark:stroke-asset-eq/85" stroke-width="1.6" stroke-linecap="round" fill="none"><line x1="2" y1="14" x2="26" y2="14"></line><line x1="14" y1="2" x2="14" y2="26"></line></g><circle cx="20" cy="8" r="4" class="fill-asset-eq"></circle><rect x="1" y="1" width="26" height="26" rx="6" fill="none" stroke-width="1.25" class="stroke-asset-eq/35 dark:stroke-asset-eq/60"></rect></svg></span><span class="min-w-0 text-balance">Крупные компании: рост и смешанный стиль</span></span></div><div class="text-[14px] leading-snug font-semibold tracking-[-0.01em] text-balance group-hover:underline">Атон – Дивидендные акции: Рантье</div></div><div class="flex shrink-0 flex-col items-end gap-1.5"><span role="img" aria-label="рейтинг 5 из 5" class="inline-flex items-center gap-0.5 whitespace-nowrap  "><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg></span><span class="text-[11px] leading-4 text-muted-foreground">За год <span class="font-mono tabular-nums text-neg">-2,9%</span></span></div></a></li><li><a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3" href="https://finmayak.com/funds/191"><div class="min-w-0"><div class="mb-1.5 flex min-w-0"><span class="inline-flex max-w-full items-start gap-1.5 rounded-md px-2 py-1 text-[12px] leading-4 font-semibold bg-asset-bd/10 text-asset-bd"><span aria-hidden="true" class="flex shrink-0 items-center"><svg viewBox="0 0 28 28" width="16" height="16" role="img" aria-label="Государственные облигации"><title>Государственные облигации</title><defs><clipPath id="sg-_r_f_"><rect x="1" y="1" width="26" height="26" rx="6"></rect></clipPath></defs><g clip-path="url(#sg-_r_f_)"><rect x="1" y="1" width="26" height="26" rx="6" class="fill-asset-bd/6 dark:fill-asset-bd/15"></rect><rect x="2" y="2" width="24" height="7" class="fill-asset-bd/25 dark:fill-asset-bd/45"></rect></g><g class="stroke-asset-bd/55 dark:stroke-asset-bd/85" stroke-width="1.6" stroke-linecap="round" fill="none"><line x1="2" y1="14" x2="26" y2="14"></line><line x1="14" y1="2" x2="14" y2="26"></line></g><g class="fill-asset-bd" transform="translate(7 0.5)"><path d="M0 3.5 L7 0 L14 3.5 Z"></path><rect x="0" y="4" width="14" height="1.4"></rect><rect x="1.4" y="6.2" width="2" height="3.6"></rect><rect x="6" y="6.2" width="2" height="3.6"></rect><rect x="10.6" y="6.2" width="2" height="3.6"></rect><rect x="0" y="10.2" width="14" height="1.6"></rect></g><rect x="1" y="1" width="26" height="26" rx="6" fill="none" stroke-width="1.25" class="stroke-asset-bd/35 dark:stroke-asset-bd/60"></rect></svg></span><span class="min-w-0 text-balance">Государственные облигации</span></span></div><div class="text-[14px] leading-snug font-semibold tracking-[-0.01em] text-balance group-hover:underline">Ингосстрах Инфляционный</div></div><div class="flex shrink-0 flex-col items-end gap-1.5"><span role="img" aria-label="рейтинг 5 из 5" class="inline-flex items-center gap-0.5 whitespace-nowrap  "><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg></span><span class="text-[11px] leading-4 text-muted-foreground">За год <span class="font-mono tabular-nums text-pos">+20,3%</span></span></div></a></li><li><a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3" href="https://finmayak.com/funds/21"><div class="min-w-0"><div class="mb-1.5 flex min-w-0"><span class="inline-flex max-w-full items-start gap-1.5 rounded-md px-2 py-1 text-[12px] leading-4 font-semibold bg-asset-mx/10 text-asset-mx"><span aria-hidden="true" class="flex shrink-0 items-center"><svg viewBox="0 0 28 28" width="16" height="16" role="img" aria-label="Смешанные: доля акций менее 35%"><title>Смешанные: доля акций менее 35%</title><defs><clipPath id="sg-_r_g_"><rect x="1" y="1" width="26" height="26" rx="6"></rect></clipPath></defs><g clip-path="url(#sg-_r_g_)"><rect x="1" y="1" width="26" height="26" rx="6" class="fill-asset-mx/6 dark:fill-asset-mx/15"></rect></g><g class="stroke-asset-mx/55 dark:stroke-asset-mx/85" stroke-width="1.6" stroke-linecap="round" fill="none"><line x1="2" y1="14" x2="26" y2="14"></line></g><rect x="2" y="11" width="8" height="6" rx="2" class="fill-asset-mx"></rect><rect x="1" y="1" width="26" height="26" rx="6" fill="none" stroke-width="1.25" class="stroke-asset-mx/35 dark:stroke-asset-mx/60"></rect></svg></span><span class="min-w-0 text-balance">Смешанные: доля акций менее 35%</span></span></div><div class="text-[14px] leading-snug font-semibold tracking-[-0.01em] text-balance group-hover:underline">ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода</div></div><div class="flex shrink-0 flex-col items-end gap-1.5"><span role="img" aria-label="рейтинг 5 из 5" class="inline-flex items-center gap-0.5 whitespace-nowrap  "><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg></span><span class="text-[11px] leading-4 text-muted-foreground">За год <span class="font-mono tabular-nums text-pos">+4,8%</span></span></div></a></li><li><a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3" href="https://finmayak.com/funds/24"><div class="min-w-0"><div class="mb-1.5 flex min-w-0"><span class="inline-flex max-w-full items-start gap-1.5 rounded-md px-2 py-1 text-[12px] leading-4 font-semibold bg-asset-eq/10 text-asset-eq"><span aria-hidden="true" class="flex shrink-0 items-center"><svg viewBox="0 0 28 28" width="16" height="16" role="img" aria-label="Крупные компании: стоимость"><title>Крупные компании: стоимость</title><defs><clipPath id="sg-_r_h_"><rect x="1" y="1" width="26" height="26" rx="6"></rect></clipPath></defs><g clip-path="url(#sg-_r_h_)"><rect x="1" y="1" width="26" height="26" rx="6" class="fill-asset-eq/6 dark:fill-asset-eq/15"></rect><rect x="2" y="2" width="12" height="12" class="fill-asset-eq/25 dark:fill-asset-eq/45"></rect></g><g class="stroke-asset-eq/55 dark:stroke-asset-eq/85" stroke-width="1.6" stroke-linecap="round" fill="none"><line x1="2" y1="14" x2="26" y2="14"></line><line x1="14" y1="2" x2="14" y2="26"></line></g><circle cx="8" cy="8" r="4" class="fill-asset-eq"></circle><rect x="1" y="1" width="26" height="26" rx="6" fill="none" stroke-width="1.25" class="stroke-asset-eq/35 dark:stroke-asset-eq/60"></rect></svg></span><span class="min-w-0 text-balance">Крупные компании: стоимость</span></span></div><div class="text-[14px] leading-snug font-semibold tracking-[-0.01em] text-balance group-hover:underline">Апрель Капитал – Акции</div></div><div class="flex shrink-0 flex-col items-end gap-1.5"><span role="img" aria-label="рейтинг 5 из 5" class="inline-flex items-center gap-0.5 whitespace-nowrap  "><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg></span><span class="text-[11px] leading-4 text-muted-foreground">За год <span class="font-mono tabular-nums text-neg">-13,9%</span></span></div></a></li><li><a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3" href="https://finmayak.com/funds/96"><div class="min-w-0"><div class="mb-1.5 flex min-w-0"><span class="inline-flex max-w-full items-start gap-1.5 rounded-md px-2 py-1 text-[12px] leading-4 font-semibold bg-asset-bd/10 text-asset-bd"><span aria-hidden="true" class="flex shrink-0 items-center"><svg viewBox="0 0 28 28" width="16" height="16" role="img" aria-label="Госбумаги и облигации компаний"><title>Госбумаги и облигации компаний</title><defs><clipPath id="sg-_r_i_"><rect x="1" y="1" width="26" height="26" rx="6"></rect></clipPath></defs><g clip-path="url(#sg-_r_i_)"><rect x="1" y="1" width="26" height="26" rx="6" class="fill-asset-bd/6 dark:fill-asset-bd/15"></rect><rect x="2" y="5" width="24" height="8" class="fill-asset-bd/25 dark:fill-asset-bd/45"></rect></g><g class="stroke-asset-bd/55 dark:stroke-asset-bd/85" stroke-width="1.6" stroke-linecap="round" fill="none"><line x1="2" y1="14" x2="26" y2="14"></line><line x1="14" y1="2" x2="14" y2="26"></line></g><circle cx="14" cy="9" r="4" class="fill-asset-bd"></circle><rect x="1" y="1" width="26" height="26" rx="6" fill="none" stroke-width="1.25" class="stroke-asset-bd/35 dark:stroke-asset-bd/60"></rect></svg></span><span class="min-w-0 text-balance">Госбумаги и облигации компаний</span></span></div><div class="text-[14px] leading-snug font-semibold tracking-[-0.01em] text-balance group-hover:underline">Оборонный</div></div><div class="flex shrink-0 flex-col items-end gap-1.5"><span role="img" aria-label="рейтинг 5 из 5" class="inline-flex items-center gap-0.5 whitespace-nowrap  "><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" class="text-gold-star"><path d="M12 2.5l2.97 6.02 6.65.97-4.81 4.69 1.14 6.62L12 17.77l-5.95 3.13 1.14-6.62-4.81-4.69 6.65-.97L12 2.5z" class="fill-current " stroke-width="0"></path></svg></span><span class="text-[11px] leading-4 text-muted-foreground">За год <span class="font-mono tabular-nums text-pos">+13,5%</span></span></div></a></li></ul><div class="border-t border-border px-5 pt-3 pb-4"><a class="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90" href="https://finmayak.com/funds">Все фонды<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><p class="mt-2 text-center text-[11px] leading-relaxed text-muted-foreground">Рейтинг от 29 ноября 2026 г. Доходности за год - по последним доступным данным фондов. Прошлая доходность не гарантирует будущую. Не является индивидуальной инвестиционной рекомендацией.</p></div></section></div></section><section class="mt-20 lg:mt-28"><div class="max-w-2xl"><h2 class="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">На чём основан рейтинг</h2></div><div class="mt-10 grid gap-4 md:grid-cols-3"><article class="rounded-xl border border-border bg-card p-6"><div class="flex size-10 items-center justify-center rounded-lg bg-secondary text-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database-zap size-5" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 15 21.84"></path><path d="M21 5V8"></path><path d="M21 12L18 17H22L19 22"></path><path d="M3 12A9 3 0 0 0 14.59 14.87"></path></svg></div><h3 class="mt-5 text-lg font-semibold text-foreground">Официальные данные</h3><p class="mt-3 text-sm leading-relaxed text-muted-foreground">Используем данные Московской биржи, Банка России и информацию от управляющих компаний</p></article><article class="rounded-xl border border-border bg-card p-6"><div class="flex size-10 items-center justify-center rounded-lg bg-secondary text-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-spline size-5" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7"></path></svg></div><h3 class="mt-5 text-lg font-semibold text-foreground">Научный подход</h3><p class="mt-3 text-sm leading-relaxed text-muted-foreground">Сравниваем доходность с учётом риска внутри 13 групп фондов по методологии РАНХиГС</p></article><article class="rounded-xl border border-border bg-card p-6"><div class="flex size-10 items-center justify-center rounded-lg bg-secondary text-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check size-5" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg></div><h3 class="mt-5 text-lg font-semibold text-foreground">Независимая оценка</h3><p class="mt-3 text-sm leading-relaxed text-muted-foreground">Оцениваем все фонды по единым открытым правилам. Реклама не влияет на место в рейтинге</p></article></div><p class="mt-8 text-sm"><a class="font-medium text-foreground underline underline-offset-4 hover:no-underline" href="https://finmayak.com/methodology">Подробнее о методологии рейтинга</a></p></section><section class="mt-20 lg:mt-28"><div class="max-w-2xl"><h2 class="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">С чего начать выбор фонда</h2></div><div class="mt-8 grid gap-4 sm:grid-cols-2"><a class="group rounded-xl border border-border bg-card p-6 transition-colors hover:bg-accent" href="https://finmayak.com/onboarding/story"><h3 class="flex items-center gap-3 text-lg font-semibold text-foreground"><span class="flex size-9 shrink-0 items-center justify-center rounded-lg bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers size-4" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg></span>Какие бывают фонды</h3><p class="mt-3 text-sm leading-relaxed text-muted-foreground">Рассказываем, чем отличаются фонды, как их сравнивать и что означают звёзды в рейтинге</p><span class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-foreground">Читать статью<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></a><a class="group rounded-xl border border-border bg-card p-6 transition-colors hover:bg-accent" href="https://finmayak.com/onboarding/guide"><h3 class="flex items-center gap-3 text-lg font-semibold text-foreground"><span class="flex size-9 shrink-0 items-center justify-center rounded-lg bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal size-4" aria-hidden="true"><path d="M10 5H3"></path><path d="M12 19H3"></path><path d="M14 3v4"></path><path d="M16 17v4"></path><path d="M21 12h-9"></path><path d="M21 19h-5"></path><path d="M21 5h-7"></path><path d="M8 10v4"></path><path d="M8 12H3"></path></svg></span>Подбор за 2 вопроса</h3><p class="mt-3 text-sm leading-relaxed text-muted-foreground">Ответьте на два вопроса, чтобы найти подходящую категорию и посмотреть лидеров рейтинга</p><span class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-foreground">Подобрать фонд<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></a></div></section><footer class="mt-20 border-t border-border pt-8 lg:mt-28"><div class="flex flex-col items-center justify-between gap-4 text-sm text-muted-foreground sm:flex-row"><div class="flex items-center gap-2.5"><svg viewBox="0 0 186 214" class="w-auto shrink-0 h-12" role="img" aria-label="ФинМаяк"><g transform="translate(18 0)" fill="#e3352b"><path d="M0 162V118H54V88H106V56H148V162Z"></path><path d="M127 0L150 23L127 46L104 23Z"></path></g><path transform="translate(0 188)" class="fill-foreground" d="M11.05 26V22.21Q9.05 22.55 7.25 22.05Q5.45 21.56 4.06 20.29Q2.67 19.01 1.88 17Q1.08 14.99 1.08 12.28Q1.08 9.57 1.88 7.53Q2.67 5.49 4.06 4.18Q5.45 2.87 7.25 2.35Q9.05 1.82 11.05 2.17V0H15.92V2.17Q17.93 1.82 19.73 2.35Q21.54 2.87 22.93 4.18Q24.32 5.49 25.12 7.53Q25.93 9.57 25.93 12.28Q25.93 14.99 25.12 17Q24.32 19.01 22.93 20.29Q21.54 21.56 19.73 22.05Q17.93 22.55 15.92 22.21V26ZM11.05 17.73V6.57Q9.52 6.32 8.53 6.77Q7.55 7.22 7.01 8.1Q6.48 8.97 6.27 10.08Q6.07 11.19 6.07 12.28Q6.07 13.36 6.27 14.43Q6.48 15.49 7.01 16.33Q7.55 17.17 8.53 17.57Q9.52 17.97 11.05 17.73ZM15.92 17.73Q17.46 17.97 18.43 17.56Q19.41 17.15 19.96 16.33Q20.51 15.51 20.73 14.47Q20.94 13.43 20.94 12.42Q20.94 11.41 20.73 10.29Q20.51 9.17 19.96 8.24Q19.41 7.31 18.43 6.82Q17.46 6.32 15.92 6.57ZM51.18 26H46.2V8.67L34.89 26H29.91V0H34.89V17.33L46.2 0H51.18ZM56.61 26V0H61.52V10.69H73.15V0H78.06V26H73.15V15.28H61.52V26ZM83.48 26V0H87.89L96.48 17.26L105.08 0H109.48V26H104.9V10.47L97.35 26H95.62L88.07 10.47V26ZM113.11 26 121.05 0H128.38L136.33 26H131.27L129.59 20.58H119.81L118.16 26ZM128.18 16 124.66 4.6 121.2 16ZM159.09 26H154.18V17.19H148.7L144.43 26H138.86L143.56 16.38Q141.86 15.62 140.85 14.17Q139.23 11.86 139.23 8.59Q139.23 6.41 139.94 4.63Q140.65 2.85 142.13 1.68Q143.61 0.51 145.94 0.14Q146.47 0.05 147.1 0.03Q147.73 0 148.11 0H159.09ZM154.18 12.6V4.59H148.33Q147.95 4.59 147.49 4.62Q147.04 4.66 146.66 4.77Q145.67 5.04 145.13 5.68Q144.59 6.32 144.38 7.1Q144.17 7.89 144.17 8.59Q144.17 9.3 144.38 10.08Q144.59 10.87 145.13 11.51Q145.67 12.15 146.66 12.42Q147.04 12.53 147.49 12.57Q147.95 12.6 148.33 12.6ZM164.51 26V0H169.43V11.99L179.32 0H185.31L174.44 12.82L186 26H179.79L169.43 14.16V26Z"></path></svg><span>Платформа коллективных инвестиций</span></div></div></footer></div></main><footer class="mt-12 border-t border-sidebar-border/70"><div class="mx-auto w-full max-w-7xl px-4 pt-6 pb-20 text-sm sm:pb-6 text-muted-foreground">Вопросы и предложения: <a href="mailto:finmayak@moex.com" class="font-medium text-foreground underline-offset-4 hover:underline">finmayak@moex.com</a></div></footer></div><div role="region" aria-label="Уведомление об использовании cookie" class="fixed right-3 bottom-3 z-50 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-lg bg-foreground/40 py-1.5 pr-1.5 pl-3.5 text-xs leading-snug text-background shadow-md backdrop-blur-sm sm:right-4 sm:bottom-4"><p>Мы используем <a href="https://finmayak.com/docs/pravila-cookie.pdf" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:no-underline">cookie</a> для лучшей работы сайта</p><button type="button" aria-label="Закрыть" class="shrink-0 cursor-pointer rounded p-1 opacity-80 hover:opacity-100 focus-visible:outline-2 focus-visible:outline-current"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-3.5" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div><section aria-label="Уведомления alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false" data-react-aria-top-layer="true"></section></div>
+  
+</body></html>

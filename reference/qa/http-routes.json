@@ -1,0 +1,2912 @@
+[
+  {
+    "route": "/learn/kak-sravnivat-fondy",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/1",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/10",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/11",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/12",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/13",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/14",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/15",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/16",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/17",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/18",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/19",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/2",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/20",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/21",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/22",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/23",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/24",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/25",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/26",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/27",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/28",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/29",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/3",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/30",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/31",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/32",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/33",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/34",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/35",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/36",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/37",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/38",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/39",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/4",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/40",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/41",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/42",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/43",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/44",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/45",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/46",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/47",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/48",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/49",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/5",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/50",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/51",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/7",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/8",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies/9",
+    "status": 200,
+    "component": "companies/show",
+    "matches": true
+  },
+  {
+    "route": "/companies",
+    "status": 200,
+    "component": "companies/index",
+    "matches": true
+  },
+  {
+    "route": "/compare",
+    "status": 200,
+    "component": "funds/compare",
+    "matches": true
+  },
+  {
+    "route": "/funds/102",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/152",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/21",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/24",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/96",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/191",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/disclosure",
+    "status": 200,
+    "component": "disclosure",
+    "matches": true
+  },
+  {
+    "route": "/funds/1",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/10",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/100",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/101",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/103",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/104",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/105",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/106",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/107",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/108",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/109",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/11",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/110",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/111",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/112",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/113",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/114",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/115",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/116",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/117",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/118",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/119",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/12",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/120",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/121",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/122",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/123",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/124",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/125",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/126",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/127",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/128",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/129",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/13",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/130",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/131",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/132",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/133",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/134",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/135",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/136",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/137",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/138",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/139",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/14",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/140",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/141",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/142",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/143",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/144",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/145",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/146",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/147",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/148",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/149",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/15",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/150",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/151",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/153",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/154",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/155",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/156",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/157",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/158",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/159",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/16",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/160",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/161",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/162",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/163",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/164",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/165",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/166",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/167",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/168",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/169",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/17",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/170",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/171",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/172",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/173",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/174",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/175",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/176",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/177",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/178",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/179",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/18",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/180",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/181",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/182",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/183",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/184",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/185",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/186",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/187",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/188",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/189",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/19",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/190",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/192",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/193",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/194",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/195",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/196",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/197",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/198",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/199",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/2",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/20",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/200",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/201",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/202",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/203",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/204",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/205",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/206",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/207",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/208",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/209",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/210",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/211",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/212",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/213",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/214",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/215",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/216",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/217",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/218",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/219",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/22",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/220",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/221",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/222",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/223",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/224",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/225",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/226",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/227",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/228",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/229",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/23",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/230",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/231",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/232",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/233",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/234",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/235",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/236",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/237",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/238",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/239",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/240",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/241",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/242",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/243",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/244",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/245",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/246",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/247",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/248",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/249",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/25",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/250",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/251",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/252",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/253",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/254",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/255",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/256",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/257",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/258",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/259",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/26",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/260",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/261",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/262",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/263",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/264",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/265",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/266",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/267",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/268",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/269",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/27",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/270",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/271",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/272",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/273",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/274",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/275",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/276",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/277",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/278",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/279",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/28",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/280",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/281",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/282",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/283",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/284",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/285",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/286",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/287",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/288",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/289",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/29",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/290",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/291",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/292",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/293",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/294",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/295",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/296",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/297",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/298",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/299",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/3",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/30",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/300",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/301",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/302",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/303",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/304",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/305",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/306",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/307",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/308",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/309",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/31",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/310",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/311",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/312",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/313",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/314",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/315",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/316",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/317",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/318",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/319",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/32",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/320",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/321",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/322",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/323",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/324",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/325",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/326",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/327",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/328",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/329",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/33",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/330",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/331",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/332",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/333",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/334",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/335",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/336",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/337",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/338",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/339",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/34",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/340",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/341",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/342",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/343",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/344",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/345",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/346",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/347",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/348",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/349",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/35",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/350",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/351",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/352",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/353",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/354",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/355",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/356",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/357",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/358",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/359",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/36",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/360",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/361",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/362",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/363",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/364",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/365",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/366",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/367",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/368",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/369",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/37",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/370",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/371",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/38",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/39",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/4",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/40",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/41",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/42",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/43",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/44",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/45",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/46",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/47",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/48",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/49",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/5",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/50",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/51",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/52",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/53",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/54",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/55",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/56",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/57",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/58",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/587",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/59",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/6",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/60",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/61",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/62",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/63",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/64",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/65",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/66",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/67",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/68",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/69",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/7",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/70",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/71",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/713",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/72",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/73",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/74",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/740",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/744",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/745",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/746",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/747",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/748",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/75",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/76",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/77",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/78",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/79",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/80",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/81",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/82",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/83",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/84",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/85",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/86",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/87",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/88",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/89",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/9",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/90",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/91",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/92",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/93",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/94",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/95",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/97",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/98",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds/99",
+    "status": 200,
+    "component": "funds/show",
+    "matches": true
+  },
+  {
+    "route": "/funds",
+    "status": 200,
+    "component": "funds/index",
+    "matches": true
+  },
+  {
+    "route": "/groups/akcii-krupnye-kompanii-rost",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/akcii-krupnye-kompanii-stoimost",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/akcii-maloj-kapitalizacii",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/akcii-srednej-kapitalizacii",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/akcii",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/denezhnyj-rynok-rubli",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/denezhnyj-rynok-yuani",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/denezhnyj-rynok",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/dragmetally",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/gos-i-korporativnye-obligacii",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/gosudarstvennye-obligacii",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/korporativnye-obligacii-aa-fiksirovannyj-kupon",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/korporativnye-obligacii-nizhe-aa",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/obligacii-s-plavayushchim-kuponom",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/obligacii",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/smeshannye-agressivnye",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/smeshannye-konservativnye",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/smeshannye-umerennye",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/smeshannye",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups/valyutnye-obligacii",
+    "status": 200,
+    "component": "groups/show",
+    "matches": true
+  },
+  {
+    "route": "/groups",
+    "status": 200,
+    "component": "groups/index",
+    "matches": true
+  },
+  {
+    "route": "/onboarding/guide",
+    "status": 200,
+    "component": "onboarding/guide",
+    "matches": true
+  },
+  {
+    "route": "/",
+    "status": 200,
+    "component": "main",
+    "matches": true
+  },
+  {
+    "route": "/leaders/flows",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/marathon",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/max_drawdown",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/new_funds",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/overpay",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/rating_moves",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/return_1m",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/return_1y",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/return_3y",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/sharpe",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/size",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/ter",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders/volatility",
+    "status": 200,
+    "component": "leaders/show",
+    "matches": true
+  },
+  {
+    "route": "/leaders",
+    "status": 200,
+    "component": "leaders/index",
+    "matches": true
+  },
+  {
+    "route": "/learn/dohodnost",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/learn/fondy-denezhnogo-rynka",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/learn/fondy-obligaciy",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/learn/fondy-zolota",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/learn/pif-i-bpif",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/learn/raskhody",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/learn/rejting",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/learn/vyplaty",
+    "status": 200,
+    "component": "learn/show",
+    "matches": true
+  },
+  {
+    "route": "/learn",
+    "status": 200,
+    "component": "learn/index",
+    "matches": true
+  },
+  {
+    "route": "/market",
+    "status": 200,
+    "component": "market/index",
+    "matches": true
+  },
+  {
+    "route": "/methodology/rating",
+    "status": 200,
+    "component": "methodology/rating",
+    "matches": true
+  },
+  {
+    "route": "/methodology",
+    "status": 200,
+    "component": "methodology",
+    "matches": true
+  },
+  {
+    "route": "/onboarding/cards",
+    "status": 200,
+    "component": "onboarding/cards",
+    "matches": true
+  },
+  {
+    "route": "/onboarding",
+    "status": 200,
+    "component": "onboarding/hub",
+    "matches": true
+  },
+  {
+    "route": "/onboarding/story",
+    "status": 200,
+    "component": "onboarding/story",
+    "matches": true
+  }
+]

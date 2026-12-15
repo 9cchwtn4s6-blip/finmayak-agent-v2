@@ -1,0 +1,1181 @@
+[
+  {
+    "route": "/",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "click": "button[aria-label='Другие разделы']",
+    "wait": "[role='menu']",
+    "widths": [
+      1920,
+      1440,
+      1280
+    ],
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds",
+    "click": "button[data-slot='dropdown-menu-trigger']:text-is('Рейтинг')",
+    "wait": "[role='menu']",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?page=2",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?page=8",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?q=yzzyx",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?group=bd&stars=4",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?bands=1",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?sort=actual_ter_pct&direction=asc",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 97.5896,
+    "pixel_identical": false,
+    "images": "1920-ab37f93532"
+  },
+  {
+    "route": "/funds/191",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/66",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/283",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups/akcii",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups/gosudarstvennye-obligacii",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders/rating_moves",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders/ter",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 83.5231,
+    "pixel_identical": false,
+    "images": "1920-079617773f"
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 58.6892,
+    "pixel_identical": false,
+    "images": "1920-fbef50eb86"
+  },
+  {
+    "route": "/compare",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 99.9905,
+    "pixel_identical": false,
+    "images": "1920-29f201ad77"
+  },
+  {
+    "route": "/compare?funds=315%2C207%2C53",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 98.9338,
+    "pixel_identical": false,
+    "images": "1920-7687b1236d"
+  },
+  {
+    "route": "/learn",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/learn/kak-sravnivat-fondy",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/learn/vyplaty",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/methodology",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/methodology/rating",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/disclosure",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies/8",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/cards",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/story",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/guide",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/guide?cat=bd",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/finmayak-demo-route-not-found",
+    "status": 404,
+    "ready": "#app h1",
+    "width": 1920,
+    "height": 1080,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "click": "button[aria-label='Другие разделы']",
+    "wait": "[role='menu']",
+    "widths": [
+      1920,
+      1440,
+      1280
+    ],
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds",
+    "click": "button[data-slot='dropdown-menu-trigger']:text-is('Рейтинг')",
+    "wait": "[role='menu']",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?page=2",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?page=8",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?q=yzzyx",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?group=bd&stars=4",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?bands=1",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?sort=actual_ter_pct&direction=asc",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/191",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/66",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/283",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups/akcii",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups/gosudarstvennye-obligacii",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders/rating_moves",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders/ter",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 32.9664,
+    "pixel_identical": false,
+    "images": "1440-079617773f"
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 43.5423,
+    "pixel_identical": false,
+    "images": "1440-fbef50eb86"
+  },
+  {
+    "route": "/compare",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 99.9849,
+    "pixel_identical": false,
+    "images": "1440-29f201ad77"
+  },
+  {
+    "route": "/compare?funds=315%2C207%2C53",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 99.0671,
+    "pixel_identical": false,
+    "images": "1440-7687b1236d"
+  },
+  {
+    "route": "/learn",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/learn/kak-sravnivat-fondy",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/learn/vyplaty",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/methodology",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/methodology/rating",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/disclosure",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies/8",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/cards",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/story",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/guide",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/guide?cat=bd",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/finmayak-demo-route-not-found",
+    "status": 404,
+    "ready": "#app h1",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "click": "button[aria-label='Другие разделы']",
+    "wait": "[role='menu']",
+    "widths": [
+      1920,
+      1440,
+      1280
+    ],
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds",
+    "click": "button[data-slot='dropdown-menu-trigger']:text-is('Рейтинг')",
+    "wait": "[role='menu']",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?page=2",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?page=8",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?q=yzzyx",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?group=bd&stars=4",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?bands=1",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?sort=actual_ter_pct&direction=asc",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/191",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/66",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/283",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups/akcii",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups/gosudarstvennye-obligacii",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders/rating_moves",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders/ter",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 82.247,
+    "pixel_identical": false,
+    "images": "1280-079617773f"
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 89.577,
+    "pixel_identical": false,
+    "images": "1280-fbef50eb86"
+  },
+  {
+    "route": "/compare",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 99.983,
+    "pixel_identical": false,
+    "images": "1280-29f201ad77"
+  },
+  {
+    "route": "/compare?funds=315%2C207%2C53",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 98.9504,
+    "pixel_identical": false,
+    "images": "1280-7687b1236d"
+  },
+  {
+    "route": "/learn",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/learn/kak-sravnivat-fondy",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/learn/vyplaty",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/methodology",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/methodology/rating",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/disclosure",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies/8",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/cards",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/story",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/guide",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/guide?cat=bd",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/finmayak-demo-route-not-found",
+    "status": 404,
+    "ready": "#app h1",
+    "width": 1280,
+    "height": 900,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/",
+    "click": "button[aria-label='Открыть меню']",
+    "wait": "[role='dialog']",
+    "widths": [
+      390
+    ],
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds",
+    "click": "button[data-slot='dropdown-menu-trigger']:text-is('Рейтинг')",
+    "wait": "[role='menu']",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?page=2",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?page=8",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?q=yzzyx",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?group=bd&stars=4",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?bands=1",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds?sort=actual_ter_pct&direction=asc",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/191",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/66",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/funds/283",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups/akcii",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/groups/gosudarstvennye-obligacii",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders/rating_moves",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/leaders/ter",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/market?view=stories&story=growth",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 50.3372,
+    "pixel_identical": false,
+    "images": "390-079617773f"
+  },
+  {
+    "route": "/market?view=stories&story=fees",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 92.2336,
+    "pixel_identical": false,
+    "images": "390-fbef50eb86"
+  },
+  {
+    "route": "/compare",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 99.9405,
+    "pixel_identical": false,
+    "images": "390-29f201ad77"
+  },
+  {
+    "route": "/compare?funds=315%2C207%2C53",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 99.9405,
+    "pixel_identical": false,
+    "images": "390-7687b1236d"
+  },
+  {
+    "route": "/learn",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/learn/kak-sravnivat-fondy",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/learn/vyplaty",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/methodology",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/methodology/rating",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/disclosure",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/companies/8",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/cards",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/story",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/guide",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/onboarding/guide?cat=bd",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  },
+  {
+    "route": "/finmayak-demo-route-not-found",
+    "status": 404,
+    "ready": "#app h1",
+    "width": 390,
+    "height": 844,
+    "identical_rgb_pct": 100.0,
+    "pixel_identical": true
+  }
+]

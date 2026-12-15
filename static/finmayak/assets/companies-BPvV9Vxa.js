@@ -1,0 +1,1 @@
+import{A as e}from"./app-CMWKbt_1.js";var t=e({url:`/companies/{managementCompany}`,methods:[`get`,`head`],parameters:[`managementCompany`]});export{t};

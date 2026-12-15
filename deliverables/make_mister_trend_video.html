@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><title>FinMayak video render</title>
+<style>body{margin:0;background:#171719;color:#fff;font:16px Arial;display:grid;place-items:center;height:100vh}main{width:min(90vw,900px);text-align:center}canvas{width:100%;border-radius:16px;box-shadow:0 20px 90px #0008}button{margin:18px;padding:14px 28px;border:0;border-radius:30px;background:#d52b20;color:white;font-weight:bold;font-size:17px;cursor:pointer}</style>
+<main><canvas id="c" width="1280" height="720"></canvas><br><button id="go">СОЗДАТЬ ВИДЕО • 20 СЕК</button><p id="status">Запись создастся в формате WebM со звуком</p></main>
+<script>
+const c=document.querySelector('#c'),x=c.getContext('2d'),img=new Image();img.src='../static/mr-fund/welcome.webp';
+const scenes=[
+ ['НАЙДИТЕ ФОНД ПОД СВОЮ ЦЕЛЬ','Мистер Тренд помогает разобраться в фондах'],
+ ['Расскажите о своей цели','Накопить к дате • создать запас • вырастить капитал'],
+ ['Ответьте на 7 коротких вопросов','Срок • сумма • отношение к риску'],
+ ['Получите подходящие варианты','Сравните фонды по расходам и просадкам'],
+ ['Выбирайте осознанно','Понятные объяснения — один фонд или несколько']
+];
+function rr(a,b,w,h,r,col){x.fillStyle=col;x.beginPath();x.roundRect(a,b,w,h,r);x.fill()}
+function draw(t){let s=Math.min(4,Math.floor(t/4)),u=t%4, W=1280,H=720;x.clearRect(0,0,W,H);let g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#f7f4ef');g.addColorStop(1,'#e6f5ef');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.fillStyle='#c9271d';x.fillRect(62,52,40,34);x.fillStyle='#201d1b';x.font='bold 24px Arial';x.fillText('ФИНМАЯК',115,80);x.fillStyle='#777';x.font='18px Arial';x.fillText('finmayak.com',1050,75);
+ rr(60,125,1160,515,24,'#ffffff');x.fillStyle='#211f1e';x.font='bold 42px Arial';x.fillText(scenes[s][0],105,205);x.fillStyle='#756e69';x.font='23px Arial';x.fillText(scenes[s][1],108,250);
+ rr(105,295,650,285,18,'#f7f5f2');x.fillStyle='#c9271d';x.font='bold 24px Arial';x.fillText(s===0?'Помощник по фондам ФинМаяка':s===1?'Выберите задачу':s===2?'Подбор по цели':s===3?'Сравнение фондов':'Ваш план инвестирования',140,345);
+ const rows=s===1?['Запас на непредвиденные расходы','Накопить к определённой дате','Увеличить капитал за несколько лет']:s===2?['На какой срок инвестируете?','Какая сумма на старте?','Как относитесь к колебаниям?']:s===3?['Расходы фонда','Просадки цены пая','Рейтинг и управляющая компания']:['План: 1–3 подходящих фонда','Объяснение плюсов и рисков','Решение остаётся за вами'];
+ rows.forEach((z,i)=>{let yy=380+i*62;rr(132,yy,590,48,12,'#fff');x.strokeStyle='#e5ded8';x.strokeRect(132,yy,590,48);x.fillStyle='#34302d';x.font='20px Arial';x.fillText(z,154,yy+31);x.fillStyle='#d12a20';x.fillText(s===3?'✓':'›',680,yy+31)});
+ rr(825,285,345,300,22,'#e6f7ef');if(img.complete)x.drawImage(img,850,290+Math.sin(t*2)*5,300,245);rr(865,525,265,45,12,'#fff');x.fillStyle='#4b413d';x.font='18px Arial';x.fillText(s===4?'Понимайте, что выбираете':'Мистер Тренд рядом',886,555);
+ let px=180+(s*145)%510+Math.sin(t*4)*25,py=405+((s%3)*62);x.fillStyle='#222';x.beginPath();x.moveTo(px,py);x.lineTo(px+2,py+24);x.lineTo(px+8,py+17);x.lineTo(px+16,py+31);x.lineTo(px+22,py+28);x.lineTo(px+14,py+15);x.lineTo(px+25,py+14);x.closePath();x.fill();if(u<.7){x.beginPath();x.arc(px+8,py+8,26*(1-u/.7),0,7);x.strokeStyle='#d52b20';x.lineWidth=3;x.stroke()}
+ x.fillStyle='#d52b20';x.fillRect(106,610,(t/20)*1060,5);x.fillStyle='#756e69';x.font='16px Arial';x.fillText('МИСТЕР ТРЕНД',105,675);x.fillText('Подбор • сравнение • понятные решения',850,675)
+}
+let start=performance.now(),raf;function loop(now){let t=(now-start)/1000;draw(t);if(t<20)raf=requestAnimationFrame(loop)}draw(0);
+document.querySelector('#go').onclick=async()=>{document.querySelector('#go').disabled=true;let ac=new AudioContext(),dest=ac.createMediaStreamDestination(),gain=ac.createGain();gain.gain.value=.035;let osc=ac.createOscillator();osc.type='sine';osc.frequency.value=220;let lfo=ac.createOscillator(),lg=ac.createGain();lfo.frequency.value=.22;lg.gain.value=80;lfo.connect(lg);lg.connect(osc.frequency);osc.connect(gain);gain.connect(dest);osc.start();lfo.start();let stream=c.captureStream(30);dest.stream.getAudioTracks().forEach(a=>stream.addTrack(a));let rec=new MediaRecorder(stream,{mimeType:'video/webm;codecs=vp9,opus'}),chunks=[];rec.ondataavailable=e=>chunks.push(e.data);rec.onstop=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(chunks,{type:'video/webm'}));a.download='Мистер-Тренд-FinMayak-20сек.webm';a.click();document.querySelector('#status').textContent='Готово: видео 20 секунд, музыка и звуковая дорожка';};await ac.resume();start=performance.now();raf=requestAnimationFrame(loop);rec.start();setTimeout(()=>{cancelAnimationFrame(raf);rec.stop();osc.stop();ac.close()},20000)};
+</script>

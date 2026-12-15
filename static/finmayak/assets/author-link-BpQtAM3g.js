@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CH7W3zsc.js";import{T as t,Zt as n}from"./app-CMWKbt_1.js";var r=e();function i({handle:e,className:i,children:a}){return e?(0,r.jsx)(n,{href:t.url(e),className:i,children:a}):(0,r.jsx)(`span`,{className:i,children:a})}export{i as t};

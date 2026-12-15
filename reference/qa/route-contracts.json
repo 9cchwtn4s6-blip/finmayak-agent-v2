@@ -1,0 +1,3397 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/1",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/10",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/11",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/12",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/13",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/14",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/15",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/16",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/17",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/18",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/19",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/2",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/20",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/21",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/22",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/23",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/24",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/25",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/26",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/27",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/28",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/29",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/3",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/30",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/31",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/32",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/33",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/34",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/35",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/36",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/37",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/38",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/39",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/4",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/40",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/41",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/42",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/43",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/44",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/45",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/46",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/47",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/48",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/49",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/5",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/50",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/51",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/7",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/8",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/companies/9",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/compare",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/disclosure",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/1",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/10",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/100",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/101",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/102",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/103",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/104",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/105",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/106",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/107",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/108",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/109",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/11",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/110",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/111",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/112",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/113",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/114",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/115",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/116",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/117",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/118",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/119",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/12",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/120",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/121",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/122",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/123",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/124",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/125",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/126",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/127",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/128",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/129",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/13",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/130",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/131",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/132",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/133",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/134",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/135",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/136",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/137",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/138",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/139",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/14",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/140",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/141",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/142",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/143",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/144",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/145",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/146",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/147",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/148",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/149",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/15",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/150",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/151",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/152",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/153",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/154",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/155",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/156",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/157",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/158",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/159",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/16",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/160",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/161",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/162",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/163",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/164",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/165",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/166",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/167",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/168",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/169",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/17",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/170",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/171",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/172",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/173",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/174",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/175",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/176",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/177",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/178",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/179",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/18",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/180",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/181",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/182",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/183",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/184",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/185",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/186",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/187",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/188",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/189",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/19",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/190",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/191",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/192",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/193",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/194",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/195",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/196",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/197",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/198",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/199",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/2",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/20",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/200",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/201",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/202",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/203",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/204",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/205",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/206",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/207",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/208",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/209",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/21",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/210",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/211",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/212",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/213",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/214",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/215",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/216",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/217",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/218",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/219",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/22",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/220",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/221",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/222",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/223",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/224",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/225",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/226",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/227",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/228",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/229",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/23",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/230",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/231",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/232",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/233",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/234",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/235",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/236",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/237",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/238",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/239",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/24",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/240",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/241",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/242",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/243",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/244",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/245",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/246",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/247",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/248",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/249",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/25",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/250",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/251",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/252",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/253",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/254",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/255",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/256",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/257",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/258",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/259",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/26",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/260",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/261",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/262",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/263",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/264",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/265",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/266",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/267",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/268",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/269",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/27",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/270",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/271",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/272",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/273",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/274",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/275",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/276",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/277",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/278",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/279",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/28",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/280",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/281",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/282",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/283",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/284",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/285",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/286",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/287",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/288",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/289",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/29",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/290",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/291",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/292",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/293",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/294",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/295",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/296",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/297",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/298",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/299",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/3",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/30",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/300",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/301",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/302",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/303",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/304",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/305",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/306",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/307",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/308",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/309",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/31",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/310",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/311",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/312",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/313",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/314",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/315",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/316",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/317",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/318",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/319",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/32",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/320",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/321",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/322",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/323",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/324",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/325",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/326",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/327",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/328",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/329",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/33",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/330",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/331",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/332",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/333",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/334",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/335",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/336",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/337",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/338",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/339",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/34",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/340",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/341",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/342",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/343",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/344",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/345",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/346",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/347",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/348",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/349",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/35",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/350",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/351",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/352",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/353",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/354",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/355",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/356",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/357",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/358",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/359",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/36",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/360",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/361",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/362",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/363",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/364",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/365",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/366",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/367",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/368",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/369",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/37",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/370",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/371",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/38",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/39",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/4",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/40",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/41",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/42",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/43",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/44",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/45",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/46",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/47",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/48",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/49",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/5",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/50",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/51",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/52",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/53",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/54",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/55",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/56",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/57",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/58",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/587",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/59",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/6",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/60",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/61",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/62",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/63",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/64",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/65",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/66",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/67",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/68",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/69",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/7",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/70",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/71",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/713",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/72",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/73",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/74",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/740",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/744",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/745",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/746",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/747",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/748",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/75",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/76",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/77",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/78",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/79",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/80",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/81",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/82",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/83",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/84",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/85",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/86",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/87",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/88",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/89",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/9",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/90",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/91",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/92",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/93",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/94",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/95",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/96",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/97",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/98",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/funds/99",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/akcii",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/akcii-krupnye-kompanii-rost",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/akcii-krupnye-kompanii-stoimost",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/akcii-maloj-kapitalizacii",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/akcii-srednej-kapitalizacii",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/denezhnyj-rynok",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/denezhnyj-rynok-rubli",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/denezhnyj-rynok-yuani",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/dragmetally",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/gos-i-korporativnye-obligacii",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/gosudarstvennye-obligacii",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/korporativnye-obligacii-aa-fiksirovannyj-kupon",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/korporativnye-obligacii-nizhe-aa",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/obligacii",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/obligacii-s-plavayushchim-kuponom",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/smeshannye",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/smeshannye-agressivnye",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/smeshannye-konservativnye",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/smeshannye-umerennye",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/groups/valyutnye-obligacii",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/flows",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/marathon",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/max_drawdown",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/new_funds",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/overpay",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/rating_moves",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/return_1m",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/return_1y",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/return_3y",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/sharpe",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/size",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/ter",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/leaders/volatility",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/dohodnost",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/fondy-denezhnogo-rynka",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/fondy-obligaciy",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/fondy-zolota",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/kak-sravnivat-fondy",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/pif-i-bpif",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/raskhody",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/rejting",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/learn/vyplaty",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/market",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/methodology",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/methodology/rating",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/onboarding",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/onboarding/cards",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/onboarding/guide",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  },
+  {
+    "path": "/onboarding/story",
+    "status": 200,
+    "component_matches": true,
+    "prop_differences": [],
+    "missing_assets": []
+  }
+]

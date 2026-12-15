@@ -1,0 +1,11 @@
+{
+  "comparison_remove_to_zero": true,
+  "criterion_period_share_and_back": true,
+  "live_target_12_to_36_months": true,
+  "mobile_390_no_overflow": true,
+  "no_external_requests": true,
+  "extreme_target_alternative_applied": true,
+  "comparison_header_controls_above_addition": true,
+  "return_from_card_to_same_comparison": true,
+  "mobile_jump_to_chat_and_fund_count": true
+}

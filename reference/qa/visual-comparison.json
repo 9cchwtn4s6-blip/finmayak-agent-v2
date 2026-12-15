@@ -1,0 +1,74 @@
+[
+  {
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/funds",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/funds/191",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/onboarding/guide",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/market",
+    "width": 1440,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/funds",
+    "width": 390,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/funds/191",
+    "width": 390,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/compare?funds=152%2C191",
+    "width": 390,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/onboarding/guide",
+    "width": 390,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  },
+  {
+    "route": "/market",
+    "width": 390,
+    "height": 900,
+    "identical_rgb_pct": 100.0
+  }
+]

@@ -1,0 +1,32 @@
+name: FinMayak Hybrid Monitoring Cron
+
+on:
+  schedule:
+    # Runs every 30 minutes externally against Vercel (Pro not required) or self-hosted endpoint.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Monitoring source mode (hybrid, moex, finmayak)"
+        required: false
+        default: "hybrid"
+
+concurrency:
+  group: finmayak-monitoring-refresh
+  cancel-in-progress: false
+
+jobs:
+  trigger-monitoring:
+    runs-on: ubuntu-latest
+    if: ${{ secrets.FINMAYAK_CRON_URL != '' && secrets.MONITORING_CRON_SECRET != '' }}
+    steps:
+      - name: Trigger protected /api/monitoring/cron
+        env:
+          CRON_URL: ${{ secrets.FINMAYAK_CRON_URL }}
+          CRON_SECRET: ${{ secrets.MONITORING_CRON_SECRET }}
+          MODE: ${{ github.event.inputs.mode || 'hybrid' }}
+        run: |
+          curl --fail --silent --show-error --max-time 55 \
+            -X POST "${CRON_URL%/}/api/monitoring/cron?mode=${MODE}" \
+            -H "Authorization: Bearer ${CRON_SECRET}" \
+            -H "Accept: application/json"

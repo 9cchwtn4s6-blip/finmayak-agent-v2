@@ -1,0 +1,1 @@
+import{A as e}from"./app-CMWKbt_1.js";var t=e({url:`/onboarding`,methods:[`get`,`head`]}),n=e({url:`/onboarding/cards`,methods:[`get`,`head`]}),r=e({url:`/onboarding/story`,methods:[`get`,`head`]}),i=e({url:`/onboarding/guide`,methods:[`get`,`head`]});export{r as i,i as n,t as r,n as t};

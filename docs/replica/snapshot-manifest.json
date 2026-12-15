@@ -1,0 +1,25 @@
+{
+  "snapshot_date": "2026-12-10",
+  "source": "https://finmayak.com",
+  "page_bundle_version": "20896374aed7e7a24fddaddbc2c639ad",
+  "rating_as_of": "2026-11-30",
+  "catalog_pages": 8,
+  "catalog_funds": 376,
+  "catalog_orderings": [
+    "actual_ter_pct:asc",
+    "actual_ter_pct:desc",
+    "full_name:asc",
+    "full_name:desc",
+    "nav:asc",
+    "nav:desc",
+    "return_2y:asc",
+    "return_2y:desc"
+  ],
+  "public_pages": 485,
+  "fund_card_pages": 378,
+  "funds_with_native_comparison": 378,
+  "market_scope_views": 14,
+  "market_stories": 2,
+  "snapshot": "static/finmayak/snapshot.json.gz",
+  "snapshot_sha256": "b27315c73655c7aabd016d63d13b5b72945798b39037748dd2d652709f5adacd"
+}

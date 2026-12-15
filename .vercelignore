@@ -1,0 +1,37 @@
+# Do not upload secrets or local state
+.env
+.env.*
+.vercel/
+.git/
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/
+logs/
+*.jsonl
+*.sqlite3
+.tts_cache/
+
+# Contest documentation and local research
+*.md
+reference/
+docs/
+deliverables/
+mascot_3d/
+*.blend
+*.zip
+/demo.mp4
+/concept-art-finmayak-arrow-coin.png
+
+# Local utilities and test suites
+app.py
+benchmark_models.py
+build_workspace.py
+build_zip.py
+capture_finmayak.py
+fetch_fonts.py
+import_finmayak_snapshot.py
+rebuild_reference.py
+replica.py
+test_*.py
+verify_*.py
