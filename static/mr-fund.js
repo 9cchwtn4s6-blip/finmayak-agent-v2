@@ -1015,22 +1015,15 @@ function showStart() {
       ${action("Подобрать по цели", "7 вопросов о ваших планах и риске", "goal")}
       ${action("Сравнить фонды", "Расходы фонда и падения цены пая", "compare")}
       <button type="button" class="mr-fund-action" data-mode="compare">
-        <span class="mf-symbol"><svg viewBox="0 0 52 52" fill="none" aria-hidden="true" focusable="false">
-          <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4.5 31h13l-1.8 15h-9.4z" fill="#e9f3ff"/><path d="M7.2 31c.4 3.4 1.8 5.1 3.8 5.1s3.4-1.7 3.8-5.1"/>
-            <path d="M19.5 25h13l-1.8 21h-9.4z" fill="#f0e9ff"/><path d="M22.2 25c.4 3.4 1.8 5.1 3.8 5.1s3.4-1.7 3.8-5.1"/>
-            <path d="M34.5 31h13l-1.8 15h-9.4z" fill="#e8f7ef"/><path d="M37.2 31c.4 3.4 1.8 5.1 3.8 5.1s3.4-1.7 3.8-5.1"/>
-          </g>
-          <g fill="#fff8e8" stroke="#d89a42" stroke-width="1.5">
-            <ellipse cx="11" cy="23" rx="3.5" ry="5"/><ellipse cx="26" cy="16" rx="3.5" ry="5"/><ellipse cx="41" cy="23" rx="3.5" ry="5"/>
-          </g>
-          <path d="m6 11 3 3 6-7M21 5l3 3 6-6M36 11l3 3 6-7" stroke="#3a9b68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg></span>
+        <span class="mf-symbol"><img class="mf-portfolio-baskets" src="/static/mr-fund/portfolio-baskets.png" alt="" width="256" height="256" loading="eager" decoding="async"></span>
         <span><strong>Собрать портфель из двух и более фондов</strong><small>Диверсификация инвестиций</small></span>${CHEVRON}
       </button>
       ${action("Объясни по-простому", "Что такое пай, просадка и рейтинг", "explain")}
       <a class="mr-fund-action mf-telegram-action" href="https://t.me/share/url?url=${encodeURIComponent(location.href)}&text=${encodeURIComponent("Хочу обсудить подбор фондов в ФинМаяке")}" target="_blank" rel="noopener noreferrer">
-        <span class="mf-symbol" aria-hidden="true">✈</span><span><strong>Общение в Telegram</strong><small>Поделиться ФинМаяком и начать обсуждение</small></span>${CHEVRON}
+        <span class="mf-symbol" aria-hidden="true"><svg viewBox="0 0 52 52" fill="none" focusable="false">
+          <path d="M26 4.5c-11.9 0-21.5 9-21.5 20.1 0 6.1 2.9 11.6 7.6 15.3l-.9 8.5 8.1-4.3c2.1.6 4.4.9 6.7.9 11.9 0 21.5-9 21.5-20.1S37.9 4.5 26 4.5Z" fill="currentColor"/>
+          <path d="m14.7 24.2 21.1-8.1c1-.4 1.9.2 1.5 1.8l-3.6 17.2c-.3 1.2-1 1.5-2.1.9l-6-4.4-2.9 2.8c-.3.3-.6.6-1.2.6l.4-6.2 11.3-10.2c.5-.4-.1-.7-.7-.3L18.6 27.1l-5.9-1.8c-1.3-.4-1.3-1 .3-1.1l1.7 0Z" fill="#fff"/>
+        </svg></span><span><strong>Продолжить общение в Telegram</strong><small>Поделиться ФинМаяком и начать обсуждение</small></span>${CHEVRON}
       </a>
       ${currentFund() ? action("Разобрать этот фонд", "Показатели карточки и что они значат", "fund") : ""}
     </div>
