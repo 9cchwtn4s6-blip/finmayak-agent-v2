@@ -1015,8 +1015,18 @@ function showStart() {
       ${action("Подобрать по цели", "7 вопросов о ваших планах и риске", "goal")}
       ${action("Сравнить фонды", "Расходы фонда и падения цены пая", "compare")}
       <button type="button" class="mr-fund-action" data-mode="compare">
-        <span class="mf-symbol"><svg viewBox="0 0 52 52" fill="none" aria-hidden="true">${ACTION_ICONS.compare}</svg></span>
-        <span><strong>Собрать портфель из двух и более фондов</strong><small>Выберите от двух до пяти фондов и сравните их состав</small></span>${CHEVRON}
+        <span class="mf-symbol"><svg viewBox="0 0 52 52" fill="none" aria-hidden="true" focusable="false">
+          <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 31h13l-1.8 15h-9.4z" fill="#e9f3ff"/><path d="M7.2 31c.4 3.4 1.8 5.1 3.8 5.1s3.4-1.7 3.8-5.1"/>
+            <path d="M19.5 25h13l-1.8 21h-9.4z" fill="#f0e9ff"/><path d="M22.2 25c.4 3.4 1.8 5.1 3.8 5.1s3.4-1.7 3.8-5.1"/>
+            <path d="M34.5 31h13l-1.8 15h-9.4z" fill="#e8f7ef"/><path d="M37.2 31c.4 3.4 1.8 5.1 3.8 5.1s3.4-1.7 3.8-5.1"/>
+          </g>
+          <g fill="#fff8e8" stroke="#d89a42" stroke-width="1.5">
+            <ellipse cx="11" cy="23" rx="3.5" ry="5"/><ellipse cx="26" cy="16" rx="3.5" ry="5"/><ellipse cx="41" cy="23" rx="3.5" ry="5"/>
+          </g>
+          <path d="m6 11 3 3 6-7M21 5l3 3 6-6M36 11l3 3 6-7" stroke="#3a9b68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg></span>
+        <span><strong>Собрать портфель из двух и более фондов</strong><small>Диверсификация инвестиций</small></span>${CHEVRON}
       </button>
       ${action("Объясни по-простому", "Что такое пай, просадка и рейтинг", "explain")}
       <a class="mr-fund-action mf-telegram-action" href="https://t.me/share/url?url=${encodeURIComponent(location.href)}&text=${encodeURIComponent("Хочу обсудить подбор фондов в ФинМаяке")}" target="_blank" rel="noopener noreferrer">
